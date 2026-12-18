@@ -170,7 +170,7 @@ a.blurb{cursor:pointer}
 /* ---------- footer ---------- */
 .site-footer{
   position:relative;padding:0 0 54px;color:#c9c9c9;
-  background:#1b130d url("https://gentilanga.it/wp-content/uploads/2024/06/nocciole-tavolo.jpg") center/cover no-repeat;
+  background:#1b130d url("../img/nocciole-tavolo.jpg") center/cover no-repeat;
 }
 .site-footer .row.rope{width:100%;max-width:100%;padding:0}
 .site-footer .rope img{width:100%;aspect-ratio:1024/152;object-fit:cover}
