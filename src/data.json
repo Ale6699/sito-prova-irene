@@ -1,0 +1,2965 @@
+{
+ "azienda-agricola-e-laboratorio-artigianale": {
+  "title": "Azienda agricola e laboratorio artigianale | GentiLanga prodotti a base di nocciole delle Langhe",
+  "desc": "",
+  "secs": [
+   {
+    "rows": [
+     {
+      "cols": [
+       {
+        "w": "4_4",
+        "mods": [
+         {
+          "t": "image",
+          "k": "et_pb_image_0",
+          "src": "raccolta-nocciole.jpg",
+          "w": "1600",
+          "h": "896"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "cols": [
+       {
+        "w": "4_4",
+        "mods": [
+         {
+          "t": "text",
+          "k": "et_pb_text_0",
+          "html": "<h1>Azienda agricola…</h1>"
+         },
+         {
+          "t": "text",
+          "k": "et_pb_text_1",
+          "html": "<p>GentiLanga è un’azienda agricola a conduzione familiare, guidata con passione e dedizione da Domenico Boffa e suo figlio Lorenzo. Situata nel pittoresco territorio di Trezzo Tinella, alle porte di Alba, nel cuore delle Langhe, l’azienda si dedica alla coltivazione delle rinomate “Nocciola Piemonte IGP”, una delle eccellenze gastronomiche del Piemonte.</p> <p>La storia di GentiLanga è una storia di amore per la terra e di rispetto per la tradizione. Domenico e Lorenzo, con un profondo legame con il territorio e un impegno instancabile, coltivano le nocciole con metodi tradizionali, garantendo la massima qualità del prodotto. Le colline di Trezzo Tinella, con il loro microclima ideale e il terreno fertile, offrono un ambiente perfetto per la crescita delle migliori nocciole piemontesi.</p>"
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "rows": [
+     {
+      "cols": [
+       {
+        "w": "4_4",
+        "mods": [
+         {
+          "t": "image",
+          "k": "et_pb_image_1",
+          "src": "Azienda-GentiLanga.jpg",
+          "w": "1600",
+          "h": "906"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "cols": [
+       {
+        "w": "4_4",
+        "mods": [
+         {
+          "t": "text",
+          "k": "et_pb_text_2",
+          "html": "<h1>…e laboratorio artigianale</h1>"
+         },
+         {
+          "t": "text",
+          "k": "et_pb_text_3",
+          "html": "<p>Ma la passione di GentiLanga non si ferma alla coltivazione. Nella loro cascina, situata sulle suggestive colline delle Langhe, Domenico e Lorenzo trasformano le nocciole con maestria artigianale, creando prodotti di eccellenza che portano con sé tutto il sapore autentico e genuino delle nocciole piemontesi. Dal loro laboratorio escono delizie come nocciole tostate, pasta di nocciole, granella di nocciole e prodotti ricoperti di cioccolato, tutti realizzati con cura e attenzione ai dettagli.</p> <p>Ogni prodotto GentiLanga è il risultato di un processo meticoloso, che inizia con la selezione delle migliori nocciole e prosegue con la lavorazione artigianale, rispettando le tecniche tradizionali ma con uno sguardo attento all’innovazione. Questo approccio consente di preservare e valorizzare le caratteristiche organolettiche delle nocciole, offrendo al consumatore un’esperienza gustativa unica.</p> <p>GentiLanga non è solo un produttore di eccellenze gastronomiche, ma un vero e proprio ambasciatore del territorio delle Langhe. Ogni prodotto racconta una storia di tradizione, passione e autenticità, che Domenico e Lorenzo condividono con chiunque desideri scoprire i sapori inconfondibili delle nocciole piemontesi.</p> <p>Venite a scoprire GentiLanga, dove la tradizione incontra l’artigianalità e la qualità delle “Nocciola Piemonte IGP” delle Langhe si trasforma in autentiche prelibatezze.</p>"
+         },
+         {
+          "t": "button",
+          "href": "/nocciole-tostate/",
+          "txt": "Scopri i nostri prodotti"
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "anim": [
+   {
+    "class": "et_pb_image_0",
+    "style": "zoom",
+    "repeat": "once",
+    "duration": "1000ms",
+    "delay": "0ms",
+    "intensity": "2%",
+    "starting_opacity": "0%",
+    "speed_curve": "ease-in-out",
+    "style_tablet": "transformAnim",
+    "style_phone": "transformAnim"
+   },
+   {
+    "class": "et_pb_image_1",
+    "style": "zoom",
+    "repeat": "once",
+    "duration": "1000ms",
+    "delay": "0ms",
+    "intensity": "2%",
+    "starting_opacity": "0%",
+    "speed_curve": "ease-in-out",
+    "style_tablet": "transformAnim",
+    "style_phone": "transformAnim"
+   }
+  ]
+ },
+ "contatti-e-dove-siamo": {
+  "title": "Contatti e dove siamo | GentiLanga prodotti a base di nocciole delle Langhe",
+  "desc": "",
+  "secs": [
+   {
+    "rows": [
+     {
+      "cols": [
+       {
+        "w": "1_2",
+        "mods": [
+         {
+          "t": "text",
+          "k": "et_pb_text_0",
+          "html": "<h1>A tua disposizione…</h1>"
+         },
+         {
+          "t": "text",
+          "k": "et_pb_text_1",
+          "html": "<p>Benvenuto nella pagina contatti di GentiLanga, rinomata azienda nella produzione e vendita di nocciole e prodotti a base di nocciole delle Langhe.</p> <p>Siamo orgogliosi di offrirti nocciole di altissima qualità, certificate “Nocciola Piemonte IGP”, e una gamma di prodotti che ne esaltano il sapore e le caratteristiche uniche.</p> <p>Per qualsiasi informazione, domanda o richiesta, non esitare a contattarci. Saremo felici di assisterti e di rispondere a tutte le tue esigenze.</p>"
+         },
+         {
+          "t": "text",
+          "k": "et_pb_text_2",
+          "html": "<p><strong>Lorenzo Boffa</strong><br>+39 331 4695268</p> <p><strong>Domenico Boffa</strong><br>+39 348 9187638</p>"
+         }
+        ]
+       },
+       {
+        "w": "1_2",
+        "mods": [
+         {
+          "t": "text",
+          "k": "et_pb_text_3",
+          "html": "<p>Compilate il form sottostante per inviarci un messaggio direttamente. Vi risponderemo nel più breve tempo possibile.</p>"
+         },
+         {
+          "t": "form"
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "rows": [
+     {
+      "cols": [
+       {
+        "w": "2_5",
+        "mods": [
+         {
+          "t": "text",
+          "k": "et_pb_text_4",
+          "html": "<h1>Vieni a trovarci…</h1>"
+         },
+         {
+          "t": "text",
+          "k": "et_pb_text_5",
+          "html": "<p>Visitateci direttamente presso la nostra sede per scoprire di più sui nostri prodotti e acquistare direttamente in azienda. Utilizzate la mappa interattiva qui sotto per trovarci facilmente.</p>"
+         },
+         {
+          "t": "text",
+          "k": "et_pb_text_6",
+          "html": "<p><strong>Gentilanga di Domenico Boffa</strong><br>Via Fiori 33a – Trezzo Tinella CN</p> <p>Orari di Apertura: Lun-Sab: 8:00-12:00, 14:00-19:00</p>"
+         }
+        ]
+       },
+       {
+        "w": "3_5",
+        "mods": [
+         {
+          "t": "other",
+          "cls": "et_pb_module et_pb_map_0 et_pb_map_container"
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "anim": []
+ },
+ "farina-di-nocciole": {
+  "title": "Farina di nocciole | GentiLanga prodotti a base di nocciole delle Langhe",
+  "desc": "",
+  "secs": [
+   {
+    "rows": [
+     {
+      "cols": [
+       {
+        "w": "3_5",
+        "mods": [
+         {
+          "t": "image",
+          "k": "et_pb_image_0",
+          "src": "busta-farina-nocciole.jpg",
+          "w": "1000",
+          "h": "1400"
+         }
+        ]
+       },
+       {
+        "w": "2_5",
+        "mods": [
+         {
+          "t": "text",
+          "k": "et_pb_text_0",
+          "html": "<h1>Farina di nocciole</h1> <p>“Nocciola Piemonte IGP” delle Langhe</p>"
+         },
+         {
+          "t": "text",
+          "k": "et_pb_text_1",
+          "html": "<p>Le nocciole utilizzate per produrre questa farina sono selezionate con cura e sottoposte a un processo di tostatura che ne esalta l’aroma e la croccantezza. Successivamente, vengono macinate finemente per ottenere una farina dal colore caldo e dall’intenso profumo di nocciola tostata. La qualità superiore delle nocciole, garantita dalla denominazione “Nocciola Piemonte IGP”, assicura un prodotto che rispetta rigorosi standard di produzione e valorizza le caratteristiche organolettiche del frutto.</p> <p>La farina di nocciole tostate è un ingrediente estremamente versatile in cucina. Può essere utilizzata per preparare dolci come torte, biscotti, crostate e muffins, conferendo alle preparazioni una consistenza morbida e un sapore ricco e aromatico. È perfetta anche per arricchire creme, gelati e dessert al cucchiaio, offrendo un tocco di eleganza e raffinatezza.</p>"
+         },
+         {
+          "t": "button",
+          "href": "/contatti-e-dove-siamo/",
+          "txt": "La voglio!"
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "rows": [
+     {
+      "cols": [
+       {
+        "w": "4_4",
+        "mods": [
+         {
+          "t": "text",
+          "k": "et_pb_text_2",
+          "html": "<h4>“Nocciola Piemonte IGP” delle Langhe</h4> <h2>Come utilizzare al meglio la farina di nocciole</h2>"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "cols": [
+       {
+        "w": "1_2",
+        "mods": [
+         {
+          "t": "blurb",
+          "k": "et_pb_blurb_0",
+          "src": null,
+          "h": "Preparare dolci",
+          "d": "<p>Sostituisci parte della farina tradizionale con la farina di nocciole nelle tue ricette di torte e muffin. Questo aggiungerà un sapore ricco e una consistenza morbida, perfetta per dolci come la torta di nocciole o i muffin al cioccolato. Utilizza la farina di nocciole per preparare biscotti fragranti e croccanti. Puoi aggiungerla all’impasto dei biscotti per un tocco di nocciola tostata che li renderà irresistibili.</p>"
+         },
+         {
+          "t": "blurb",
+          "k": "et_pb_blurb_1",
+          "src": null,
+          "h": "Creme e dessert",
+          "d": "<p>Prepara una deliziosa crema spalmabile di nocciole mescolando la farina di nocciole con cioccolato fuso e un po’ di olio di nocciola. Questa crema può essere utilizzata su pane, fette biscottate o per farcire dolci. Aggiungi la farina di nocciole ai gelati e alle mousse per un sapore extra e una consistenza cremosa. Prova un gelato alla nocciola o una mousse al cioccolato con nocciole tostate per un dessert sofisticato.</p>"
+         },
+         {
+          "t": "blurb",
+          "k": "et_pb_blurb_2",
+          "src": null,
+          "h": "Preparazioni salate",
+          "d": "<p>Usa la farina di nocciole per creare panature croccanti e saporite per carne, pesce e verdure. Mescolala con pangrattato e spezie a piacere per impanare petti di pollo, filetti di pesce o melanzane. Aggiungi la farina di nocciole come addensante per salse e zuppe. Oltre a dare consistenza, apporterà un gusto ricco e tostato che arricchirà i tuoi piatti salati.</p>"
+         }
+        ]
+       },
+       {
+        "w": "1_2",
+        "mods": [
+         {
+          "t": "blurb",
+          "k": "et_pb_blurb_3",
+          "src": null,
+          "h": "Pasta fresca e gnocchi",
+          "d": "<p>Integra la farina di nocciole nell’impasto di pasta fresca o gnocchi. Questo non solo aggiungerà un sapore unico, ma darà anche una texture interessante. Prova a fare tagliatelle o gnocchi di patate con un tocco di nocciola.</p>"
+         },
+         {
+          "t": "blurb",
+          "k": "et_pb_blurb_4",
+          "src": null,
+          "h": "Pane e focacce",
+          "d": "<p>Aggiungi la farina di nocciole agli impasti di pane e focacce per un gusto più ricco e una crosta croccante. Puoi sostituire una parte della farina di grano con la farina di nocciole per dare ai tuoi prodotti da forno un aroma e un sapore distintivo.</p>"
+         },
+         {
+          "t": "image",
+          "k": "et_pb_image_1",
+          "src": "farina-nocciole.jpg",
+          "w": "800",
+          "h": "566"
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "rows": [
+     {
+      "cols": [
+       {
+        "w": "4_4",
+        "mods": [
+         {
+          "t": "text",
+          "k": "et_pb_text_3",
+          "html": "<h4>“Nocciola Piemonte IGP” delle Langhe</h4> <h2>Scopri tutti i nostri prodotti</h2>"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "cols": [
+       {
+        "w": "1_3",
+        "mods": [
+         {
+          "t": "blurb",
+          "k": "et_pb_blurb_5",
+          "src": "Nocciole.jpg",
+          "h": "Nocciole tostate",
+          "d": "<p>Le nocciole delle Langhe sono apprezzate dai palati più raffinati e dai professionisti del settore alimentare.</p>"
+         }
+        ]
+       },
+       {
+        "w": "1_3",
+        "mods": [
+         {
+          "t": "blurb",
+          "k": "et_pb_blurb_6",
+          "src": "nocciole-salate.jpg",
+          "h": "Nocciole salate",
+          "d": "<p>La salatura aggiunge una dimensione di gusto che le rende particolarmente apprezzate come snack e in abbinamento con bevande.</p>"
+         }
+        ]
+       },
+       {
+        "w": "1_3",
+        "mods": [
+         {
+          "t": "blurb",
+          "k": "et_pb_blurb_7",
+          "src": "nocciole-crude.jpg",
+          "h": "Nocciole crude",
+          "d": "<p>Le nocciole crude si distinguono per il loro sapore delicato e naturale, che conserva tutte le proprietà organolettiche e nutrizionali del frutto appena raccolto.</p>"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "cols": [
+       {
+        "w": "1_3",
+        "mods": [
+         {
+          "t": "blurb",
+          "k": "et_pb_blurb_8",
+          "src": "nocciole-cioccolato-latte.jpg",
+          "h": "Nocciole al cioccolato",
+          "d": "<p>La combinazione di nocciole tostate e cioccolato al latte rappresenta un connubio di tradizione e innovazione.</p>"
+         }
+        ]
+       },
+       {
+        "w": "1_3",
+        "mods": [
+         {
+          "t": "blurb",
+          "k": "et_pb_blurb_9",
+          "src": "nocciole-cioccolato-fondente.jpg",
+          "h": "Nocciole al cioccolato fondente",
+          "d": "<p>Il cioccolato fondente, con le sue note amare e intense, crea un contrasto armonioso con la dolcezza naturale delle nocciole tostate.</p>"
+         }
+        ]
+       },
+       {
+        "w": "1_3",
+        "mods": [
+         {
+          "t": "blurb",
+          "k": "et_pb_blurb_10",
+          "src": "Nocciole-cioccolato-bianco.jpg",
+          "h": "Nocciole al cioccolato bianco",
+          "d": "<p>Il cioccolato bianco, con la sua dolcezza delicata e la texture cremosa, si sposa alla perfezione con il sapore aromatico delle nocciole tostate.</p>"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "cols": [
+       {
+        "w": "1_3",
+        "mods": [
+         {
+          "t": "blurb",
+          "k": "et_pb_blurb_11",
+          "src": "granella-nocciole.jpg",
+          "h": "Granella di nocciole",
+          "d": "<p>La lavorazione in granella permette di ottenere piccoli pezzi croccanti e fragranti, pronti per essere utilizzati in cucina.</p>"
+         }
+        ]
+       },
+       {
+        "w": "1_3",
+        "mods": [
+         {
+          "t": "blurb",
+          "k": "et_pb_blurb_12",
+          "src": "pasta-di-nocciole.jpg",
+          "h": "Pasta di nocciole",
+          "d": "<p>È ideale per creare creme spalmabili, gelati, torte, biscotti e molti altri dolci, offrendo una base cremosa e saporita che esalta ogni ricetta.</p>"
+         }
+        ]
+       },
+       {
+        "w": "1_3",
+        "mods": [
+         {
+          "t": "blurb",
+          "k": "et_pb_blurb_13",
+          "src": "farina-nocciole.jpg",
+          "h": "Farina di nocciole",
+          "d": "<p>Ingrediente perfetto per chi desidera arricchire le proprie ricette con un tocco di autenticità e raffinatezza.</p>"
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "anim": [
+   {
+    "class": "et_pb_image_0",
+    "style": "transformAnim",
+    "repeat": "once",
+    "duration": "1000ms",
+    "delay": "0ms",
+    "intensity": "2%",
+    "starting_opacity": "0%",
+    "speed_curve": "ease-in-out",
+    "style_tablet": "transformAnim",
+    "style_phone": "transformAnim"
+   }
+  ]
+ },
+ "granella-di-nocciole": {
+  "title": "Granella di nocciole | GentiLanga prodotti a base di nocciole delle Langhe",
+  "desc": "",
+  "secs": [
+   {
+    "rows": [
+     {
+      "cols": [
+       {
+        "w": "3_5",
+        "mods": [
+         {
+          "t": "image",
+          "k": "et_pb_image_0",
+          "src": "busta-granella-nocciole.jpg",
+          "w": "1000",
+          "h": "1400"
+         }
+        ]
+       },
+       {
+        "w": "2_5",
+        "mods": [
+         {
+          "t": "text",
+          "k": "et_pb_text_0",
+          "html": "<h1>Granella di nocciole</h1> <p>“Nocciola Piemonte IGP” delle Langhe</p>"
+         },
+         {
+          "t": "text",
+          "k": "et_pb_text_1",
+          "html": "<p>La granella di nocciole tostate “Nocciola Piemonte IGP” delle Langhe rappresenta un ingrediente versatile e pregiato, capace di arricchire e valorizzare una vasta gamma di preparazioni culinarie. Ottenuta dalle migliori nocciole coltivate nelle colline delle Langhe, questa granella si distingue per la qualità superiore e il gusto intenso delle nocciole piemontesi, garantite dall’Indicazione Geografica Protetta (IGP).</p> <p>Le nocciole utilizzate per produrre la granella sono accuratamente selezionate e tostate secondo metodi artigianali che ne esaltano l’aroma e la croccantezza. La tostatura conferisce alle nocciole un sapore ricco e avvolgente, mentre la lavorazione in granella permette di ottenere piccoli pezzi croccanti e fragranti, pronti per essere utilizzati in cucina.</p>"
+         },
+         {
+          "t": "button",
+          "href": "/contatti-e-dove-siamo/",
+          "txt": "La voglio!"
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "rows": [
+     {
+      "cols": [
+       {
+        "w": "4_4",
+        "mods": [
+         {
+          "t": "text",
+          "k": "et_pb_text_2",
+          "html": "<h4>“Nocciola Piemonte IGP” delle Langhe</h4> <h2>Come utilizzare al meglio la granella di nocciole</h2>"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "cols": [
+       {
+        "w": "1_2",
+        "mods": [
+         {
+          "t": "blurb",
+          "k": "et_pb_blurb_0",
+          "src": null,
+          "h": "Dessert e dolci",
+          "d": "<p>La granella di nocciole è perfetta per decorare e arricchire torte, biscotti, muffin e cupcakes. Aggiungila all’impasto per una texture croccante o spargila sulla superficie dei dolci prima di infornarli. È anche ideale per guarnire gelati e mousse, aggiungendo un contrasto croccante e un sapore intenso.</p>"
+         },
+         {
+          "t": "blurb",
+          "k": "et_pb_blurb_1",
+          "src": null,
+          "h": "Creme e yogurt",
+          "d": "<p>Aggiungi la granella di nocciole a yogurt, creme e budini per un tocco di croccantezza e un sapore in più. È particolarmente deliziosa con yogurt, panna cotta o budini al cioccolato, creando un contrasto di consistenze e arricchendo il gusto complessivo.</p>"
+         },
+         {
+          "t": "blurb",
+          "k": "et_pb_blurb_2",
+          "src": null,
+          "h": "Insalate e piatti salati",
+          "d": "<p>La granella di nocciole può essere utilizzata per dare un tocco di originalità e croccantezza alle insalate. Provala con insalate di verdure fresche, rucola, formaggi morbidi e frutta, come pere o mele. Puoi anche aggiungerla a primi piatti, come risotti e pasta, per un gusto unico e una texture interessante.</p>"
+         }
+        ]
+       },
+       {
+        "w": "1_2",
+        "mods": [
+         {
+          "t": "blurb",
+          "k": "et_pb_blurb_3",
+          "src": null,
+          "h": "Panature e crostature",
+          "d": "<p>Utilizza la granella di nocciole per creare panature croccanti per carni, pesci e verdure. Mescolala con pangrattato e spezie a piacere, poi utilizza la miscela per impanare filetti di pollo, trota o zucchine. La croccantezza delle nocciole tostate aggiungerà una dimensione extra ai tuoi piatti.</p>"
+         },
+         {
+          "t": "blurb",
+          "k": "et_pb_blurb_4",
+          "src": null,
+          "h": "Preparazioni Gourmet",
+          "d": "<p>La granella di nocciole è perfetta per preparazioni gourmet e piatti raffinati. Usala per guarnire piatti di formaggi stagionati e antipasti eleganti. È eccellente anche come ingrediente in salse e condimenti per arrosti, offrendo un tocco di eleganza e un sapore inconfondibile.</p>"
+         },
+         {
+          "t": "image",
+          "k": "et_pb_image_1",
+          "src": "granella-nocciole.jpg",
+          "w": "800",
+          "h": "484"
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "rows": [
+     {
+      "cols": [
+       {
+        "w": "4_4",
+        "mods": [
+         {
+          "t": "text",
+          "k": "et_pb_text_3",
+          "html": "<h4>“Nocciola Piemonte IGP” delle Langhe</h4> <h2>Scopri tutti i nostri prodotti</h2>"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "cols": [
+       {
+        "w": "1_3",
+        "mods": [
+         {
+          "t": "blurb",
+          "k": "et_pb_blurb_5",
+          "src": "Nocciole.jpg",
+          "h": "Nocciole tostate",
+          "d": "<p>Le nocciole delle Langhe sono apprezzate dai palati più raffinati e dai professionisti del settore alimentare.</p>"
+         }
+        ]
+       },
+       {
+        "w": "1_3",
+        "mods": [
+         {
+          "t": "blurb",
+          "k": "et_pb_blurb_6",
+          "src": "nocciole-salate.jpg",
+          "h": "Nocciole salate",
+          "d": "<p>La salatura aggiunge una dimensione di gusto che le rende particolarmente apprezzate come snack e in abbinamento con bevande.</p>"
+         }
+        ]
+       },
+       {
+        "w": "1_3",
+        "mods": [
+         {
+          "t": "blurb",
+          "k": "et_pb_blurb_7",
+          "src": "nocciole-crude.jpg",
+          "h": "Nocciole crude",
+          "d": "<p>Le nocciole crude si distinguono per il loro sapore delicato e naturale, che conserva tutte le proprietà organolettiche e nutrizionali del frutto appena raccolto.</p>"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "cols": [
+       {
+        "w": "1_3",
+        "mods": [
+         {
+          "t": "blurb",
+          "k": "et_pb_blurb_8",
+          "src": "nocciole-cioccolato-latte.jpg",
+          "h": "Nocciole al cioccolato",
+          "d": "<p>La combinazione di nocciole tostate e cioccolato al latte rappresenta un connubio di tradizione e innovazione.</p>"
+         }
+        ]
+       },
+       {
+        "w": "1_3",
+        "mods": [
+         {
+          "t": "blurb",
+          "k": "et_pb_blurb_9",
+          "src": "nocciole-cioccolato-fondente.jpg",
+          "h": "Nocciole al cioccolato fondente",
+          "d": "<p>Il cioccolato fondente, con le sue note amare e intense, crea un contrasto armonioso con la dolcezza naturale delle nocciole tostate.</p>"
+         }
+        ]
+       },
+       {
+        "w": "1_3",
+        "mods": [
+         {
+          "t": "blurb",
+          "k": "et_pb_blurb_10",
+          "src": "Nocciole-cioccolato-bianco.jpg",
+          "h": "Nocciole al cioccolato bianco",
+          "d": "<p>Il cioccolato bianco, con la sua dolcezza delicata e la texture cremosa, si sposa alla perfezione con il sapore aromatico delle nocciole tostate.</p>"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "cols": [
+       {
+        "w": "1_3",
+        "mods": [
+         {
+          "t": "blurb",
+          "k": "et_pb_blurb_11",
+          "src": "granella-nocciole.jpg",
+          "h": "Granella di nocciole",
+          "d": "<p>La lavorazione in granella permette di ottenere piccoli pezzi croccanti e fragranti, pronti per essere utilizzati in cucina.</p>"
+         }
+        ]
+       },
+       {
+        "w": "1_3",
+        "mods": [
+         {
+          "t": "blurb",
+          "k": "et_pb_blurb_12",
+          "src": "pasta-di-nocciole.jpg",
+          "h": "Pasta di nocciole",
+          "d": "<p>È ideale per creare creme spalmabili, gelati, torte, biscotti e molti altri dolci, offrendo una base cremosa e saporita che esalta ogni ricetta.</p>"
+         }
+        ]
+       },
+       {
+        "w": "1_3",
+        "mods": [
+         {
+          "t": "blurb",
+          "k": "et_pb_blurb_13",
+          "src": "farina-nocciole.jpg",
+          "h": "Farina di nocciole",
+          "d": "<p>Ingrediente perfetto per chi desidera arricchire le proprie ricette con un tocco di autenticità e raffinatezza.</p>"
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "anim": [
+   {
+    "class": "et_pb_image_0",
+    "style": "transformAnim",
+    "repeat": "once",
+    "duration": "1000ms",
+    "delay": "0ms",
+    "intensity": "2%",
+    "starting_opacity": "0%",
+    "speed_curve": "ease-in-out",
+    "style_tablet": "transformAnim",
+    "style_phone": "transformAnim"
+   }
+  ]
+ },
+ "home": {
+  "title": "GentiLanga prodotti a base di nocciole delle Langhe |",
+  "desc": "",
+  "secs": [
+   {
+    "rows": [
+     {
+      "cols": [
+       {
+        "w": "1_2",
+        "mods": [
+         {
+          "t": "image",
+          "k": "et_pb_image_0",
+          "src": "Nocciola-Piemonte-IGP-delle-Langhe.jpg",
+          "w": "824",
+          "h": "1000"
+         }
+        ]
+       },
+       {
+        "w": "1_2",
+        "mods": [
+         {
+          "t": "text",
+          "k": "et_pb_text_0",
+          "html": "<h1>“Nocciola Piemonte IGP” delle Langhe</h1>"
+         },
+         {
+          "t": "text",
+          "k": "et_pb_text_1",
+          "html": "<p>La denominazione “Nocciola Piemonte IGP” garantisce l’origine e il processo di produzione secondo rigidi standard di qualità. La raccolta manuale, la selezione accurata e la tostatura artigianale permettono di conservare intatti gli aromi e il sapore intenso delle nocciole, rendendole un ingrediente pregiato in molte preparazioni culinarie.</p> <p>La “Nocciola Piemonte IGP” si distingue per la sua forma rotonda, il guscio sottile e il gheriglio compatto, dal colore chiaro e dalla consistenza croccante. La tostatura ne esalta ulteriormente il profumo e il gusto, conferendo alle nocciole una nota di dolcezza e un retrogusto persistente che le rende irresistibili sia al naturale che come base per dolci, creme, cioccolati e prodotti da forno.</p>"
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "rows": [
+     {
+      "cols": [
+       {
+        "w": "1_5",
+        "mods": []
+       },
+       {
+        "w": "3_5",
+        "mods": [
+         {
+          "t": "text",
+          "k": "et_pb_text_2",
+          "html": "<h2>Nocciole intere</h2> <p>Le nocciole tostate “Nocciola Piemonte IGP” delle Langhe offrono un’esperienza gustativa unica, sia consumate da sole che come ingrediente in svariate preparazioni culinarie. La loro croccantezza e il sapore ricco le rendono uno snack ideale per ogni momento della giornata, perfetto per una pausa golosa e salutare.</p>"
+         }
+        ]
+       },
+       {
+        "w": "1_5",
+        "mods": []
+       }
+      ]
+     },
+     {
+      "cols": [
+       {
+        "w": "1_3",
+        "mods": [
+         {
+          "t": "blurb",
+          "k": "et_pb_blurb_0",
+          "src": "Nocciole.jpg",
+          "h": "Nocciole tostate",
+          "d": "<p>Le nocciole delle Langhe sono apprezzate dai palati più raffinati e dai professionisti del settore alimentare.</p>"
+         }
+        ]
+       },
+       {
+        "w": "1_3",
+        "mods": [
+         {
+          "t": "blurb",
+          "k": "et_pb_blurb_1",
+          "src": "nocciole-salate.jpg",
+          "h": "Nocciole salate",
+          "d": "<p>La salatura aggiunge una dimensione di gusto che le rende particolarmente apprezzate come snack e in abbinamento con bevande.</p>"
+         }
+        ]
+       },
+       {
+        "w": "1_3",
+        "mods": [
+         {
+          "t": "blurb",
+          "k": "et_pb_blurb_2",
+          "src": "nocciole-crude.jpg",
+          "h": "Nocciole crude",
+          "d": "<p>Le nocciole crude si distinguono per il loro sapore delicato e naturale, che conserva tutte le proprietà organolettiche e nutrizionali del frutto appena raccolto.</p>"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "cols": [
+       {
+        "w": "1_5",
+        "mods": []
+       },
+       {
+        "w": "3_5",
+        "mods": [
+         {
+          "t": "text",
+          "k": "et_pb_text_3",
+          "html": "<h2>Nocciole ricoperte di cioccolato</h2> <p>Le Nocciole tostate ricoperte di cioccolato al latte rappresentano una deliziosa combinazione di sapori e tradizione, che unisce l’eccellenza delle nocciole piemontesi con la dolcezza del cioccolato al latte.</p>"
+         }
+        ]
+       },
+       {
+        "w": "1_5",
+        "mods": []
+       }
+      ]
+     },
+     {
+      "cols": [
+       {
+        "w": "1_3",
+        "mods": [
+         {
+          "t": "blurb",
+          "k": "et_pb_blurb_3",
+          "src": "nocciole-cioccolato-latte.jpg",
+          "h": "Nocciole al cioccolato",
+          "d": "<p>La combinazione di nocciole tostate e cioccolato al latte rappresenta un connubio di tradizione e innovazione.</p>"
+         }
+        ]
+       },
+       {
+        "w": "1_3",
+        "mods": [
+         {
+          "t": "blurb",
+          "k": "et_pb_blurb_4",
+          "src": "nocciole-cioccolato-fondente.jpg",
+          "h": "Nocciole al cioccolato fondente",
+          "d": "<p>Il cioccolato fondente, con le sue note amare e intense, crea un contrasto armonioso con la dolcezza naturale delle nocciole tostate.</p>"
+         }
+        ]
+       },
+       {
+        "w": "1_3",
+        "mods": [
+         {
+          "t": "blurb",
+          "k": "et_pb_blurb_5",
+          "src": "Nocciole-cioccolato-bianco.jpg",
+          "h": "Nocciole al cioccolato bianco",
+          "d": "<p>Il cioccolato bianco, con la sua dolcezza delicata e la texture cremosa, si sposa alla perfezione con il sapore aromatico delle nocciole tostate.</p>"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "cols": [
+       {
+        "w": "1_5",
+        "mods": []
+       },
+       {
+        "w": "3_5",
+        "mods": [
+         {
+          "t": "text",
+          "k": "et_pb_text_4",
+          "html": "<h2>Nocciole trasformate</h2> <p>Prodotti d’eccellenza, che racchiudono tutto il sapore e la qualità delle migliori nocciole piemontesi. Versatili e nutrienti, sono gli ingredienti perfetti per chi desidera arricchire le proprie ricette con un tocco di autenticità e raffinatezza.</p>"
+         }
+        ]
+       },
+       {
+        "w": "1_5",
+        "mods": []
+       }
+      ]
+     },
+     {
+      "cols": [
+       {
+        "w": "1_3",
+        "mods": [
+         {
+          "t": "blurb",
+          "k": "et_pb_blurb_6",
+          "src": "granella-nocciole.jpg",
+          "h": "Granella di nocciole",
+          "d": "<p>La lavorazione in granella permette di ottenere piccoli pezzi croccanti e fragranti, pronti per essere utilizzati in cucina.</p>"
+         }
+        ]
+       },
+       {
+        "w": "1_3",
+        "mods": [
+         {
+          "t": "blurb",
+          "k": "et_pb_blurb_7",
+          "src": "pasta-di-nocciole.jpg",
+          "h": "Pasta di nocciole",
+          "d": "<p>È ideale per creare creme spalmabili, gelati, torte, biscotti e molti altri dolci, offrendo una base cremosa e saporita che esalta ogni ricetta.</p>"
+         }
+        ]
+       },
+       {
+        "w": "1_3",
+        "mods": [
+         {
+          "t": "blurb",
+          "k": "et_pb_blurb_8",
+          "src": "farina-nocciole.jpg",
+          "h": "Farina di nocciole",
+          "d": "<p>Ingrediente perfetto per chi desidera arricchire le proprie ricette con un tocco di autenticità e raffinatezza.</p>"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "cols": [
+       {
+        "w": "4_4",
+        "mods": [
+         {
+          "t": "button",
+          "href": "/contatti-e-dove-siamo/",
+          "txt": "Voglio i vostri prodotti!"
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "rows": [
+     {
+      "cols": [
+       {
+        "w": "4_4",
+        "mods": [
+         {
+          "t": "image",
+          "k": "et_pb_image_1",
+          "src": "raccolta-nocciole.jpg",
+          "w": "1600",
+          "h": "896"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "cols": [
+       {
+        "w": "4_4",
+        "mods": [
+         {
+          "t": "text",
+          "k": "et_pb_text_5",
+          "html": "<h1>Azienda agricola e laboratorio artigianale</h1>"
+         },
+         {
+          "t": "text",
+          "k": "et_pb_text_6",
+          "html": "<p>GentiLanga è un’azienda agricola a conduzione familiare, guidata con passione e dedizione da Domenico Boffa e suo figlio Lorenzo. Situata nel pittoresco territorio di Trezzo Tinella, alle porte di Alba, nel cuore delle Langhe, l’azienda si dedica alla coltivazione delle rinomate “Nocciola Piemonte IGP”, una delle eccellenze gastronomiche del Piemonte.</p> <p>Ma la passione di GentiLanga non si ferma alla coltivazione. Nella loro cascina, situata sulle suggestive colline delle Langhe, Domenico e Lorenzo trasformano le nocciole con maestria artigianale, creando prodotti di eccellenza che portano con sé tutto il sapore autentico e genuino delle nocciole piemontesi.</p>"
+         },
+         {
+          "t": "button",
+          "href": "/azienda-agricola-e-laboratorio-artigianale/",
+          "txt": "Dove nascono i nostri prodotti"
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "anim": [
+   {
+    "class": "et_pb_image_0",
+    "style": "transformAnim",
+    "repeat": "once",
+    "duration": "1000ms",
+    "delay": "0ms",
+    "intensity": "2%",
+    "starting_opacity": "0%",
+    "speed_curve": "ease-in-out",
+    "style_tablet": "transformAnim",
+    "style_phone": "transformAnim"
+   },
+   {
+    "class": "et_pb_image_1",
+    "style": "zoom",
+    "repeat": "once",
+    "duration": "1000ms",
+    "delay": "0ms",
+    "intensity": "2%",
+    "starting_opacity": "0%",
+    "speed_curve": "ease-in-out",
+    "style_tablet": "transformAnim",
+    "style_phone": "transformAnim"
+   }
+  ]
+ },
+ "nocciole-cioccolato-al-latte": {
+  "title": "Nocciole cioccolato al latte | GentiLanga prodotti a base di nocciole delle Langhe",
+  "desc": "",
+  "secs": [
+   {
+    "rows": [
+     {
+      "cols": [
+       {
+        "w": "3_5",
+        "mods": [
+         {
+          "t": "image",
+          "k": "et_pb_image_0",
+          "src": "vasetto-nocciole-cioccolato-latte.jpg",
+          "w": "1000",
+          "h": "1486"
+         }
+        ]
+       },
+       {
+        "w": "2_5",
+        "mods": [
+         {
+          "t": "text",
+          "k": "et_pb_text_0",
+          "html": "<h1>Nocciole cioccolato</h1>"
+         },
+         {
+          "t": "text",
+          "k": "et_pb_text_1",
+          "html": "<p>Le Nocciole tostate ricoperte di cioccolato al latte rappresentano una deliziosa combinazione di sapori e tradizione, che unisce l’eccellenza delle nocciole piemontesi con la dolcezza del cioccolato al latte. Queste prelibatezze sono il risultato di un’attenta selezione delle migliori nocciole coltivate nelle colline delle Langhe, una regione famosa per la sua produzione di nocciole di altissima qualità.</p> <p>Le nocciole, dopo essere state accuratamente raccolte e selezionate, vengono sottoposte a un processo di tostatura che ne esalta l’aroma e la croccantezza, mantenendo intatte le proprietà organolettiche e nutrizionali del frutto. Successivamente, le nocciole tostate vengono immerse in un finissimo cioccolato al latte, creando un equilibrio perfetto tra la croccantezza della nocciola e la morbidezza del cioccolato. Il risultato è una pralina irresistibile, che offre un’esperienza gustativa unica e appagante.</p>"
+         },
+         {
+          "t": "button",
+          "href": "/contatti-e-dove-siamo/",
+          "txt": "Le voglio!"
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "rows": [
+     {
+      "cols": [
+       {
+        "w": "4_4",
+        "mods": [
+         {
+          "t": "text",
+          "k": "et_pb_text_2",
+          "html": "<h2>Come gustare al meglio le nocciole al ciocolato</h2>"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "cols": [
+       {
+        "w": "1_2",
+        "mods": [
+         {
+          "t": "blurb",
+          "k": "et_pb_blurb_0",
+          "src": null,
+          "h": "Snack goloso",
+          "d": "<p>Gustale da sole come snack goloso in qualsiasi momento della giornata. La dolcezza del cioccolato al latte si abbina perfettamente alla croccantezza delle nocciole tostate, offrendo una pausa dolce e appagante.</p>"
+         },
+         {
+          "t": "blurb",
+          "k": "et_pb_blurb_1",
+          "src": null,
+          "h": "Con Caffè o Tè",
+          "d": "<p>Servi le nocciole ricoperte di cioccolato al latte con una tazza di caffè espresso o tè nero. La combinazione di sapori creerà un contrasto piacevole e sofisticato.</p>"
+         },
+         {
+          "t": "blurb",
+          "k": "et_pb_blurb_2",
+          "src": null,
+          "h": "Decorazione per dolci",
+          "d": "<p>Utilizzale per decorare torte, cupcakes e dessert al cucchiaio. La loro eleganza e il sapore delicato aggiungeranno un tocco speciale ai tuoi dolci.</p>"
+         }
+        ]
+       },
+       {
+        "w": "1_2",
+        "mods": [
+         {
+          "t": "blurb",
+          "k": "et_pb_blurb_3",
+          "src": null,
+          "h": "Dolce aperitivo",
+          "d": "<p>Abbinale a formaggi freschi come ricotta o mascarpone per un aperitivo dolce e cremoso. Accompagna il tutto con un bicchiere di spumante dolce per un abbinamento armonioso.</p>"
+         },
+         {
+          "t": "blurb",
+          "k": "et_pb_blurb_4",
+          "src": null,
+          "h": "Regalo Gourmet",
+          "d": "<p>Prepara confezioni regalo con le nocciole ricoperte di cioccolato al latte, perfette per sorprendere amici e familiari con una dolcezza pregiata e raffinata.</p>"
+         },
+         {
+          "t": "image",
+          "k": "et_pb_image_1",
+          "src": "nocciole-cioccolato-latte.jpg",
+          "w": "800",
+          "h": "532"
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "rows": [
+     {
+      "cols": [
+       {
+        "w": "4_4",
+        "mods": [
+         {
+          "t": "text",
+          "k": "et_pb_text_3",
+          "html": "<h4>“Nocciola Piemonte IGP” delle Langhe</h4> <h2>Scopri tutti i nostri prodotti</h2>"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "cols": [
+       {
+        "w": "1_3",
+        "mods": [
+         {
+          "t": "blurb",
+          "k": "et_pb_blurb_5",
+          "src": "Nocciole.jpg",
+          "h": "Nocciole tostate",
+          "d": "<p>Le nocciole delle Langhe sono apprezzate dai palati più raffinati e dai professionisti del settore alimentare.</p>"
+         }
+        ]
+       },
+       {
+        "w": "1_3",
+        "mods": [
+         {
+          "t": "blurb",
+          "k": "et_pb_blurb_6",
+          "src": "nocciole-salate.jpg",
+          "h": "Nocciole salate",
+          "d": "<p>La salatura aggiunge una dimensione di gusto che le rende particolarmente apprezzate come snack e in abbinamento con bevande.</p>"
+         }
+        ]
+       },
+       {
+        "w": "1_3",
+        "mods": [
+         {
+          "t": "blurb",
+          "k": "et_pb_blurb_7",
+          "src": "nocciole-crude.jpg",
+          "h": "Nocciole crude",
+          "d": "<p>Le nocciole crude si distinguono per il loro sapore delicato e naturale, che conserva tutte le proprietà organolettiche e nutrizionali del frutto appena raccolto.</p>"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "cols": [
+       {
+        "w": "1_3",
+        "mods": [
+         {
+          "t": "blurb",
+          "k": "et_pb_blurb_8",
+          "src": "nocciole-cioccolato-latte.jpg",
+          "h": "Nocciole al cioccolato",
+          "d": "<p>La combinazione di nocciole tostate e cioccolato al latte rappresenta un connubio di tradizione e innovazione.</p>"
+         }
+        ]
+       },
+       {
+        "w": "1_3",
+        "mods": [
+         {
+          "t": "blurb",
+          "k": "et_pb_blurb_9",
+          "src": "nocciole-cioccolato-fondente.jpg",
+          "h": "Nocciole al cioccolato fondente",
+          "d": "<p>Il cioccolato fondente, con le sue note amare e intense, crea un contrasto armonioso con la dolcezza naturale delle nocciole tostate.</p>"
+         }
+        ]
+       },
+       {
+        "w": "1_3",
+        "mods": [
+         {
+          "t": "blurb",
+          "k": "et_pb_blurb_10",
+          "src": "Nocciole-cioccolato-bianco.jpg",
+          "h": "Nocciole al cioccolato bianco",
+          "d": "<p>Il cioccolato bianco, con la sua dolcezza delicata e la texture cremosa, si sposa alla perfezione con il sapore aromatico delle nocciole tostate.</p>"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "cols": [
+       {
+        "w": "1_3",
+        "mods": [
+         {
+          "t": "blurb",
+          "k": "et_pb_blurb_11",
+          "src": "granella-nocciole.jpg",
+          "h": "Granella di nocciole",
+          "d": "<p>La lavorazione in granella permette di ottenere piccoli pezzi croccanti e fragranti, pronti per essere utilizzati in cucina.</p>"
+         }
+        ]
+       },
+       {
+        "w": "1_3",
+        "mods": [
+         {
+          "t": "blurb",
+          "k": "et_pb_blurb_12",
+          "src": "pasta-di-nocciole.jpg",
+          "h": "Pasta di nocciole",
+          "d": "<p>È ideale per creare creme spalmabili, gelati, torte, biscotti e molti altri dolci, offrendo una base cremosa e saporita che esalta ogni ricetta.</p>"
+         }
+        ]
+       },
+       {
+        "w": "1_3",
+        "mods": [
+         {
+          "t": "blurb",
+          "k": "et_pb_blurb_13",
+          "src": "farina-nocciole.jpg",
+          "h": "Farina di nocciole",
+          "d": "<p>Ingrediente perfetto per chi desidera arricchire le proprie ricette con un tocco di autenticità e raffinatezza.</p>"
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "anim": [
+   {
+    "class": "et_pb_image_0",
+    "style": "transformAnim",
+    "repeat": "once",
+    "duration": "1000ms",
+    "delay": "0ms",
+    "intensity": "2%",
+    "starting_opacity": "0%",
+    "speed_curve": "ease-in-out",
+    "style_tablet": "transformAnim",
+    "style_phone": "transformAnim"
+   }
+  ]
+ },
+ "nocciole-cioccolato-bianco": {
+  "title": "Nocciole cioccolato bianco | GentiLanga prodotti a base di nocciole delle Langhe",
+  "desc": "",
+  "secs": [
+   {
+    "rows": [
+     {
+      "cols": [
+       {
+        "w": "3_5",
+        "mods": [
+         {
+          "t": "image",
+          "k": "et_pb_image_0",
+          "src": "vasetto-nocciole-cioccolato-bianco.jpg",
+          "w": "1000",
+          "h": "1486"
+         }
+        ]
+       },
+       {
+        "w": "2_5",
+        "mods": [
+         {
+          "t": "text",
+          "k": "et_pb_text_0",
+          "html": "<h1>Nocciole cioccolato bianco</h1>"
+         },
+         {
+          "t": "text",
+          "k": "et_pb_text_1",
+          "html": "<p>Il cioccolato bianco, con la sua dolcezza delicata e la texture cremosa, si sposa alla perfezione con il sapore aromatico delle nocciole tostate. Questa combinazione regala una pralina golosa e irresistibile, ideale per chi ama i dolci sapori. Le nocciole ricoperte di cioccolato bianco sono perfette per accompagnare tè pomeridiani, dessert leggeri o per essere gustate come dolce sfizio in qualsiasi momento della giornata.</p> <p>Rispetto alle versioni ricoperte di cioccolato al latte o fondente, le nocciole ricoperte di cioccolato bianco offrono un’esperienza gustativa più dolce e delicata. Il cioccolato bianco enfatizza la naturale dolcezza delle nocciole, creando una pralina che risulta particolarmente amata da chi preferisce i sapori morbidi e avvolgenti. Questa variante celebra la dolcezza del cioccolato bianco e la qualità delle nocciole piemontesi, offrendo un piacere raffinato e indulgente.</p>"
+         },
+         {
+          "t": "button",
+          "href": "/contatti-e-dove-siamo/",
+          "txt": "Le voglio!"
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "rows": [
+     {
+      "cols": [
+       {
+        "w": "4_4",
+        "mods": [
+         {
+          "t": "text",
+          "k": "et_pb_text_2",
+          "html": "<h2>Come gustare al meglio le nocciole al cioccolato bianco</h2>"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "cols": [
+       {
+        "w": "1_2",
+        "mods": [
+         {
+          "t": "blurb",
+          "k": "et_pb_blurb_0",
+          "src": null,
+          "h": "Dessert after dinner",
+          "d": "<p>Gustale come dessert dopo cena, magari accompagnate da un bicchierino di liquore dolce come il Limoncello o un vino passito. La dolcezza del cioccolato bianco si sposerà bene con i sapori del liquore.</p>"
+         },
+         {
+          "t": "blurb",
+          "k": "et_pb_blurb_1",
+          "src": null,
+          "h": "Abbinamento con Tè verde",
+          "d": "<p>Servi le nocciole ricoperte di cioccolato bianco con una tazza di tè verde o tè bianco. La delicatezza del tè esalterà la dolcezza cremosa del cioccolato bianco.</p>"
+         },
+         {
+          "t": "blurb",
+          "k": "et_pb_blurb_2",
+          "src": null,
+          "h": "Decorazione per cupcakes",
+          "d": "<p>Utilizzale per decorare cupcakes alla vaniglia o al cioccolato. Aggiungeranno un tocco elegante e goloso alle tue creazioni di pasticceria.</p>"
+         }
+        ]
+       },
+       {
+        "w": "1_2",
+        "mods": [
+         {
+          "t": "blurb",
+          "k": "et_pb_blurb_3",
+          "src": null,
+          "h": "Mix di snack",
+          "d": "<p>Inseriscile in un mix di snack con biscotti leggeri e frutta secca. Questo sarà perfetto per un brunch o un picnic, offrendo un mix di dolcezza e croccantezza.</p>"
+         },
+         {
+          "t": "blurb",
+          "k": "et_pb_blurb_4",
+          "src": null,
+          "h": "Degustazione con formaggi Dolci",
+          "d": "<p>Abbinale a formaggi dolci come il Murazzano DOP o il Bra Tenero DOP. Il contrasto tra la dolcezza del cioccolato bianco e la cremosità dei formaggi creerà un’esperienza gustativa unica.</p>"
+         },
+         {
+          "t": "image",
+          "k": "et_pb_image_1",
+          "src": "Nocciole-cioccolato-bianco.jpg",
+          "w": "800",
+          "h": "553"
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "rows": [
+     {
+      "cols": [
+       {
+        "w": "4_4",
+        "mods": [
+         {
+          "t": "text",
+          "k": "et_pb_text_3",
+          "html": "<h4>“Nocciola Piemonte IGP” delle Langhe</h4> <h2>Scopri tutti i nostri prodotti</h2>"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "cols": [
+       {
+        "w": "1_3",
+        "mods": [
+         {
+          "t": "blurb",
+          "k": "et_pb_blurb_5",
+          "src": "Nocciole.jpg",
+          "h": "Nocciole tostate",
+          "d": "<p>Le nocciole delle Langhe sono apprezzate dai palati più raffinati e dai professionisti del settore alimentare.</p>"
+         }
+        ]
+       },
+       {
+        "w": "1_3",
+        "mods": [
+         {
+          "t": "blurb",
+          "k": "et_pb_blurb_6",
+          "src": "nocciole-salate.jpg",
+          "h": "Nocciole salate",
+          "d": "<p>La salatura aggiunge una dimensione di gusto che le rende particolarmente apprezzate come snack e in abbinamento con bevande.</p>"
+         }
+        ]
+       },
+       {
+        "w": "1_3",
+        "mods": [
+         {
+          "t": "blurb",
+          "k": "et_pb_blurb_7",
+          "src": "nocciole-crude.jpg",
+          "h": "Nocciole crude",
+          "d": "<p>Le nocciole crude si distinguono per il loro sapore delicato e naturale, che conserva tutte le proprietà organolettiche e nutrizionali del frutto appena raccolto.</p>"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "cols": [
+       {
+        "w": "1_3",
+        "mods": [
+         {
+          "t": "blurb",
+          "k": "et_pb_blurb_8",
+          "src": "nocciole-cioccolato-latte.jpg",
+          "h": "Nocciole al cioccolato",
+          "d": "<p>La combinazione di nocciole tostate e cioccolato al latte rappresenta un connubio di tradizione e innovazione.</p>"
+         }
+        ]
+       },
+       {
+        "w": "1_3",
+        "mods": [
+         {
+          "t": "blurb",
+          "k": "et_pb_blurb_9",
+          "src": "nocciole-cioccolato-fondente.jpg",
+          "h": "Nocciole al cioccolato fondente",
+          "d": "<p>Il cioccolato fondente, con le sue note amare e intense, crea un contrasto armonioso con la dolcezza naturale delle nocciole tostate.</p>"
+         }
+        ]
+       },
+       {
+        "w": "1_3",
+        "mods": [
+         {
+          "t": "blurb",
+          "k": "et_pb_blurb_10",
+          "src": "Nocciole-cioccolato-bianco.jpg",
+          "h": "Nocciole al cioccolato bianco",
+          "d": "<p>Il cioccolato bianco, con la sua dolcezza delicata e la texture cremosa, si sposa alla perfezione con il sapore aromatico delle nocciole tostate.</p>"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "cols": [
+       {
+        "w": "1_3",
+        "mods": [
+         {
+          "t": "blurb",
+          "k": "et_pb_blurb_11",
+          "src": "granella-nocciole.jpg",
+          "h": "Granella di nocciole",
+          "d": "<p>La lavorazione in granella permette di ottenere piccoli pezzi croccanti e fragranti, pronti per essere utilizzati in cucina.</p>"
+         }
+        ]
+       },
+       {
+        "w": "1_3",
+        "mods": [
+         {
+          "t": "blurb",
+          "k": "et_pb_blurb_12",
+          "src": "pasta-di-nocciole.jpg",
+          "h": "Pasta di nocciole",
+          "d": "<p>È ideale per creare creme spalmabili, gelati, torte, biscotti e molti altri dolci, offrendo una base cremosa e saporita che esalta ogni ricetta.</p>"
+         }
+        ]
+       },
+       {
+        "w": "1_3",
+        "mods": [
+         {
+          "t": "blurb",
+          "k": "et_pb_blurb_13",
+          "src": "farina-nocciole.jpg",
+          "h": "Farina di nocciole",
+          "d": "<p>Ingrediente perfetto per chi desidera arricchire le proprie ricette con un tocco di autenticità e raffinatezza.</p>"
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "anim": [
+   {
+    "class": "et_pb_image_0",
+    "style": "transformAnim",
+    "repeat": "once",
+    "duration": "1000ms",
+    "delay": "0ms",
+    "intensity": "2%",
+    "starting_opacity": "0%",
+    "speed_curve": "ease-in-out",
+    "style_tablet": "transformAnim",
+    "style_phone": "transformAnim"
+   }
+  ]
+ },
+ "nocciole-cioccolato-fondente": {
+  "title": "Nocciole cioccolato fondente | GentiLanga prodotti a base di nocciole delle Langhe",
+  "desc": "",
+  "secs": [
+   {
+    "rows": [
+     {
+      "cols": [
+       {
+        "w": "3_5",
+        "mods": [
+         {
+          "t": "image",
+          "k": "et_pb_image_0",
+          "src": "vasetto-nocciole-cioccolato-fondente.jpg",
+          "w": "1000",
+          "h": "1486"
+         }
+        ]
+       },
+       {
+        "w": "2_5",
+        "mods": [
+         {
+          "t": "text",
+          "k": "et_pb_text_0",
+          "html": "<h1>Nocciole cioccolato fondente</h1>"
+         },
+         {
+          "t": "text",
+          "k": "et_pb_text_1",
+          "html": "<p>Le Nocciole tostate ricoperte di cioccolato fondente rappresentano un connubio perfetto tra la tradizione piemontese e l’intensità del cioccolato fondente. Queste prelibatezze nascono dalla selezione delle migliori nocciole delle Langhe, una regione rinomata per la produzione di nocciole di qualità superiore. La tostatura esalta l’aroma e la croccantezza delle nocciole, preparandole per essere avvolte in un finissimo strato di cioccolato fondente.</p> <p>Il cioccolato fondente, con le sue note amare e intense, crea un contrasto armonioso con la dolcezza naturale delle nocciole tostate. Questa combinazione risulta in una pralina dal sapore deciso e sofisticato, perfetta per chi ama i gusti robusti e complessi. Le nocciole ricoperte di cioccolato fondente sono ideali per un momento di piacere raffinato, accompagnate da un buon caffè espresso o da un bicchiere di vino rosso corposo.</p>"
+         },
+         {
+          "t": "button",
+          "href": "/contatti-e-dove-siamo/",
+          "txt": "Le voglio!"
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "rows": [
+     {
+      "cols": [
+       {
+        "w": "4_4",
+        "mods": [
+         {
+          "t": "text",
+          "k": "et_pb_text_2",
+          "html": "<h2>Come gustare al meglio le nocciole al cioccolato fondente</h2>"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "cols": [
+       {
+        "w": "1_2",
+        "mods": [
+         {
+          "t": "blurb",
+          "k": "et_pb_blurb_0",
+          "src": null,
+          "h": "Snack energetico",
+          "d": "<p>Consumale da sole come snack energetico durante la giornata. La combinazione di cioccolato fondente e nocciole tostate fornisce energia e soddisfa la voglia di dolce senza essere troppo zuccherina.</p>"
+         },
+         {
+          "t": "blurb",
+          "k": "et_pb_blurb_1",
+          "src": null,
+          "h": "Abbinamento con vino Rosso",
+          "d": "<p>Servi le nocciole ricoperte di cioccolato fondente con un bicchiere di vino rosso corposo come il Barolo o il Barbera. Il vino esalterà le note intense del cioccolato fondente.</p>"
+         },
+         {
+          "t": "blurb",
+          "k": "et_pb_blurb_2",
+          "src": null,
+          "h": "Mix di frutta secca",
+          "d": "<p>Aggiungile a un mix di frutta secca e disidratata per un snack sano e delizioso. La presenza del cioccolato fondente aggiungerà un tocco di eleganza al mix.</p>"
+         }
+        ]
+       },
+       {
+        "w": "1_2",
+        "mods": [
+         {
+          "t": "blurb",
+          "k": "et_pb_blurb_3",
+          "src": null,
+          "h": "Garnish per gelati",
+          "d": "<p>Utilizzale come topping per gelati al cioccolato o alla vaniglia. La croccantezza delle nocciole e il sapore intenso del cioccolato fondente creeranno un contrasto delizioso.</p>"
+         },
+         {
+          "t": "blurb",
+          "k": "et_pb_blurb_4",
+          "src": null,
+          "h": "Degustazione di cioccolato",
+          "d": "<p>Includile in un vassoio di degustazione di cioccolato, insieme a diverse varietà di cioccolato fondente. Questo permetterà di apprezzare le diverse sfumature di sapore e consistenza.</p>"
+         },
+         {
+          "t": "image",
+          "k": "et_pb_image_1",
+          "src": "nocciole-cioccolato-fondente.jpg",
+          "w": "800",
+          "h": "480"
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "rows": [
+     {
+      "cols": [
+       {
+        "w": "4_4",
+        "mods": [
+         {
+          "t": "text",
+          "k": "et_pb_text_3",
+          "html": "<h4>“Nocciola Piemonte IGP” delle Langhe</h4> <h2>Scopri tutti i nostri prodotti</h2>"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "cols": [
+       {
+        "w": "1_3",
+        "mods": [
+         {
+          "t": "blurb",
+          "k": "et_pb_blurb_5",
+          "src": "Nocciole.jpg",
+          "h": "Nocciole tostate",
+          "d": "<p>Le nocciole delle Langhe sono apprezzate dai palati più raffinati e dai professionisti del settore alimentare.</p>"
+         }
+        ]
+       },
+       {
+        "w": "1_3",
+        "mods": [
+         {
+          "t": "blurb",
+          "k": "et_pb_blurb_6",
+          "src": "nocciole-salate.jpg",
+          "h": "Nocciole salate",
+          "d": "<p>La salatura aggiunge una dimensione di gusto che le rende particolarmente apprezzate come snack e in abbinamento con bevande.</p>"
+         }
+        ]
+       },
+       {
+        "w": "1_3",
+        "mods": [
+         {
+          "t": "blurb",
+          "k": "et_pb_blurb_7",
+          "src": "nocciole-crude.jpg",
+          "h": "Nocciole crude",
+          "d": "<p>Le nocciole crude si distinguono per il loro sapore delicato e naturale, che conserva tutte le proprietà organolettiche e nutrizionali del frutto appena raccolto.</p>"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "cols": [
+       {
+        "w": "1_3",
+        "mods": [
+         {
+          "t": "blurb",
+          "k": "et_pb_blurb_8",
+          "src": "nocciole-cioccolato-latte.jpg",
+          "h": "Nocciole al cioccolato",
+          "d": "<p>La combinazione di nocciole tostate e cioccolato al latte rappresenta un connubio di tradizione e innovazione.</p>"
+         }
+        ]
+       },
+       {
+        "w": "1_3",
+        "mods": [
+         {
+          "t": "blurb",
+          "k": "et_pb_blurb_9",
+          "src": "nocciole-cioccolato-fondente.jpg",
+          "h": "Nocciole al cioccolato fondente",
+          "d": "<p>Il cioccolato fondente, con le sue note amare e intense, crea un contrasto armonioso con la dolcezza naturale delle nocciole tostate.</p>"
+         }
+        ]
+       },
+       {
+        "w": "1_3",
+        "mods": [
+         {
+          "t": "blurb",
+          "k": "et_pb_blurb_10",
+          "src": "Nocciole-cioccolato-bianco.jpg",
+          "h": "Nocciole al cioccolato bianco",
+          "d": "<p>Il cioccolato bianco, con la sua dolcezza delicata e la texture cremosa, si sposa alla perfezione con il sapore aromatico delle nocciole tostate.</p>"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "cols": [
+       {
+        "w": "1_3",
+        "mods": [
+         {
+          "t": "blurb",
+          "k": "et_pb_blurb_11",
+          "src": "granella-nocciole.jpg",
+          "h": "Granella di nocciole",
+          "d": "<p>La lavorazione in granella permette di ottenere piccoli pezzi croccanti e fragranti, pronti per essere utilizzati in cucina.</p>"
+         }
+        ]
+       },
+       {
+        "w": "1_3",
+        "mods": [
+         {
+          "t": "blurb",
+          "k": "et_pb_blurb_12",
+          "src": "pasta-di-nocciole.jpg",
+          "h": "Pasta di nocciole",
+          "d": "<p>È ideale per creare creme spalmabili, gelati, torte, biscotti e molti altri dolci, offrendo una base cremosa e saporita che esalta ogni ricetta.</p>"
+         }
+        ]
+       },
+       {
+        "w": "1_3",
+        "mods": [
+         {
+          "t": "blurb",
+          "k": "et_pb_blurb_13",
+          "src": "farina-nocciole.jpg",
+          "h": "Farina di nocciole",
+          "d": "<p>Ingrediente perfetto per chi desidera arricchire le proprie ricette con un tocco di autenticità e raffinatezza.</p>"
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "anim": [
+   {
+    "class": "et_pb_image_0",
+    "style": "transformAnim",
+    "repeat": "once",
+    "duration": "1000ms",
+    "delay": "0ms",
+    "intensity": "2%",
+    "starting_opacity": "0%",
+    "speed_curve": "ease-in-out",
+    "style_tablet": "transformAnim",
+    "style_phone": "transformAnim"
+   }
+  ]
+ },
+ "nocciole-crude": {
+  "title": "Nocciole crude | GentiLanga prodotti a base di nocciole delle Langhe",
+  "desc": "",
+  "secs": [
+   {
+    "rows": [
+     {
+      "cols": [
+       {
+        "w": "3_5",
+        "mods": [
+         {
+          "t": "image",
+          "k": "et_pb_image_0",
+          "src": "busta-nocciole-crude.jpg",
+          "w": "1000",
+          "h": "1400"
+         }
+        ]
+       },
+       {
+        "w": "2_5",
+        "mods": [
+         {
+          "t": "text",
+          "k": "et_pb_text_0",
+          "html": "<h1>Nocciole crude</h1> <p>“Nocciola Piemonte IGP” delle Langhe</p>"
+         },
+         {
+          "t": "text",
+          "k": "et_pb_text_1",
+          "html": "<p>Le nocciole crude si distinguono per il loro sapore delicato e naturale, che conserva tutte le proprietà organolettiche e nutrizionali del frutto appena raccolto. In sintesi, le nocciole crude “Nocciola Piemonte IGP” delle Langhe rappresentano un’eccellenza naturale, che esalta la purezza e l’autenticità delle nocciole piemontesi, offrendo un’esperienza gustativa unica e genuina, diversa ma complementare rispetto a quella delle nocciole tostate. La consistenza delle nocciole crude è leggermente più morbida rispetto a quella delle nocciole tostate, offrendo una piacevole esperienza al palato.</p> <p>Una delle principali differenze tra le nocciole crude e quelle tostate risiede nel processo di lavorazione. Mentre le nocciole tostate subiscono un processo di cottura che ne esalta il gusto, la croccantezza e l’aroma, le nocciole crude mantengono intatti i loro sapori naturali e una consistenza più tenera. Le nocciole crude sono una fonte eccellente di nutrienti, come vitamine, minerali, antiossidanti e acidi grassi essenziali, che contribuiscono al benessere e alla salute.</p>"
+         },
+         {
+          "t": "button",
+          "href": "/contatti-e-dove-siamo/",
+          "txt": "Le voglio!"
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "rows": [
+     {
+      "cols": [
+       {
+        "w": "4_4",
+        "mods": [
+         {
+          "t": "text",
+          "k": "et_pb_text_2",
+          "html": "<h4>“Nocciola Piemonte IGP” delle Langhe</h4> <h2>Come gustare al meglio le nocciole crude</h2>"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "cols": [
+       {
+        "w": "1_2",
+        "mods": [
+         {
+          "t": "blurb",
+          "k": "et_pb_blurb_0",
+          "src": null,
+          "h": "Snack salutare",
+          "d": "<p>Le nocciole crude sono perfette da gustare al naturale come snack salutare. Grazie al loro alto contenuto di fibre, proteine e grassi buoni, sono l’ideale per spezzare la fame tra un pasto e l’altro. Portale con te in una piccola confezione e sgranocchiale durante la giornata per un apporto energetico naturale.</p>"
+         },
+         {
+          "t": "blurb",
+          "k": "et_pb_blurb_1",
+          "src": null,
+          "h": "In cucina",
+          "d": "<p>Le nocciole crude possono essere tritate grossolanamente e aggiunte a insalate miste per un tocco di croccantezza e un gusto delicato. Si abbinano particolarmente bene con insalate di spinaci, rucola, mele e formaggio di capra. Condisci il tutto con un filo di olio extravergine di oliva e aceto balsamico per un piatto ricco e bilanciato.</p>"
+         },
+         {
+          "t": "blurb",
+          "k": "et_pb_blurb_2",
+          "src": null,
+          "h": "A colazione",
+          "d": "<p>Per una colazione nutriente, aggiungi le nocciole crude intere o tritate al tuo muesli o yogurt. Questo abbinamento ti darà una carica di energia per iniziare la giornata con il piede giusto. Puoi completare il tuo muesli con frutta fresca, semi di chia e un po’ di miele per un tocco di dolcezza.</p>"
+         }
+        ]
+       },
+       {
+        "w": "1_2",
+        "mods": [
+         {
+          "t": "blurb",
+          "k": "et_pb_blurb_3",
+          "src": null,
+          "h": "Creme e latte di nocciole",
+          "d": "<p>Le nocciole crude possono essere utilizzate per preparare una deliziosa crema di nocciole fatta in casa. Basta frullare le nocciole crude fino a ottenere una pasta liscia, aggiungendo eventualmente un po’ di olio per ottenere la consistenza desiderata. Puoi anche preparare il latte di nocciole, mettendo a bagno le nocciole crude in acqua per alcune ore, frullandole con acqua fresca e filtrando il tutto. Otterrai una bevanda vegetale ricca e nutriente.</p>"
+         },
+         {
+          "t": "blurb",
+          "k": "et_pb_blurb_4",
+          "src": null,
+          "h": "Abbinamenti Gourmet",
+          "d": "<p>Le nocciole crude si sposano magnificamente con formaggi stagionati e salumi pregiati. Prova a creare un tagliere gourmet con formaggi come il Parmigiano Reggiano, il Pecorino e il Gorgonzola, accompagnati da un mix di nocciole crude e miele di acacia. Questo abbinamento esalterà i sapori contrastanti e creerà un’esperienza gustativa raffinata.</p>"
+         },
+         {
+          "t": "image",
+          "k": "et_pb_image_1",
+          "src": "nocciole-crude.jpg",
+          "w": "800",
+          "h": "496"
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "rows": [
+     {
+      "cols": [
+       {
+        "w": "4_4",
+        "mods": [
+         {
+          "t": "text",
+          "k": "et_pb_text_3",
+          "html": "<h4>“Nocciola Piemonte IGP” delle Langhe</h4> <h2>Scopri tutti i nostri prodotti</h2>"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "cols": [
+       {
+        "w": "1_3",
+        "mods": [
+         {
+          "t": "blurb",
+          "k": "et_pb_blurb_5",
+          "src": "Nocciole.jpg",
+          "h": "Nocciole tostate",
+          "d": "<p>Le nocciole delle Langhe sono apprezzate dai palati più raffinati e dai professionisti del settore alimentare.</p>"
+         }
+        ]
+       },
+       {
+        "w": "1_3",
+        "mods": [
+         {
+          "t": "blurb",
+          "k": "et_pb_blurb_6",
+          "src": "nocciole-salate.jpg",
+          "h": "Nocciole salate",
+          "d": "<p>La salatura aggiunge una dimensione di gusto che le rende particolarmente apprezzate come snack e in abbinamento con bevande.</p>"
+         }
+        ]
+       },
+       {
+        "w": "1_3",
+        "mods": [
+         {
+          "t": "blurb",
+          "k": "et_pb_blurb_7",
+          "src": "nocciole-crude.jpg",
+          "h": "Nocciole crude",
+          "d": "<p>Le nocciole crude si distinguono per il loro sapore delicato e naturale, che conserva tutte le proprietà organolettiche e nutrizionali del frutto appena raccolto.</p>"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "cols": [
+       {
+        "w": "1_3",
+        "mods": [
+         {
+          "t": "blurb",
+          "k": "et_pb_blurb_8",
+          "src": "nocciole-cioccolato-latte.jpg",
+          "h": "Nocciole al cioccolato",
+          "d": "<p>La combinazione di nocciole tostate e cioccolato al latte rappresenta un connubio di tradizione e innovazione.</p>"
+         }
+        ]
+       },
+       {
+        "w": "1_3",
+        "mods": [
+         {
+          "t": "blurb",
+          "k": "et_pb_blurb_9",
+          "src": "nocciole-cioccolato-fondente.jpg",
+          "h": "Nocciole al cioccolato fondente",
+          "d": "<p>Il cioccolato fondente, con le sue note amare e intense, crea un contrasto armonioso con la dolcezza naturale delle nocciole tostate.</p>"
+         }
+        ]
+       },
+       {
+        "w": "1_3",
+        "mods": [
+         {
+          "t": "blurb",
+          "k": "et_pb_blurb_10",
+          "src": "Nocciole-cioccolato-bianco.jpg",
+          "h": "Nocciole al cioccolato bianco",
+          "d": "<p>Il cioccolato bianco, con la sua dolcezza delicata e la texture cremosa, si sposa alla perfezione con il sapore aromatico delle nocciole tostate.</p>"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "cols": [
+       {
+        "w": "1_3",
+        "mods": [
+         {
+          "t": "blurb",
+          "k": "et_pb_blurb_11",
+          "src": "granella-nocciole.jpg",
+          "h": "Granella di nocciole",
+          "d": "<p>La lavorazione in granella permette di ottenere piccoli pezzi croccanti e fragranti, pronti per essere utilizzati in cucina.</p>"
+         }
+        ]
+       },
+       {
+        "w": "1_3",
+        "mods": [
+         {
+          "t": "blurb",
+          "k": "et_pb_blurb_12",
+          "src": "pasta-di-nocciole.jpg",
+          "h": "Pasta di nocciole",
+          "d": "<p>È ideale per creare creme spalmabili, gelati, torte, biscotti e molti altri dolci, offrendo una base cremosa e saporita che esalta ogni ricetta.</p>"
+         }
+        ]
+       },
+       {
+        "w": "1_3",
+        "mods": [
+         {
+          "t": "blurb",
+          "k": "et_pb_blurb_13",
+          "src": "farina-nocciole.jpg",
+          "h": "Farina di nocciole",
+          "d": "<p>Ingrediente perfetto per chi desidera arricchire le proprie ricette con un tocco di autenticità e raffinatezza.</p>"
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "anim": [
+   {
+    "class": "et_pb_image_0",
+    "style": "transformAnim",
+    "repeat": "once",
+    "duration": "1000ms",
+    "delay": "0ms",
+    "intensity": "2%",
+    "starting_opacity": "0%",
+    "speed_curve": "ease-in-out",
+    "style_tablet": "transformAnim",
+    "style_phone": "transformAnim"
+   }
+  ]
+ },
+ "nocciole-salate": {
+  "title": "Nocciole salate | GentiLanga prodotti a base di nocciole delle Langhe",
+  "desc": "",
+  "secs": [
+   {
+    "rows": [
+     {
+      "cols": [
+       {
+        "w": "3_5",
+        "mods": [
+         {
+          "t": "image",
+          "k": "et_pb_image_0",
+          "src": "vasetto-nocciole-salate.jpg",
+          "w": "1000",
+          "h": "1486"
+         }
+        ]
+       },
+       {
+        "w": "2_5",
+        "mods": [
+         {
+          "t": "text",
+          "k": "et_pb_text_0",
+          "html": "<h1>Nocciole salate</h1>"
+         },
+         {
+          "t": "text",
+          "k": "et_pb_text_1",
+          "html": "<p>La tostatura delle nocciole salate avviene seguendo metodi artigianali che esaltano il sapore naturale del frutto, rendendolo ancora più croccante e aromatico. A differenza delle nocciole tostate non salate, queste nocciole vengono leggermente salate dopo la tostatura, un passaggio che aggiunge una nota sapida al gusto già ricco e intenso delle nocciole. La salatura, sebbene delicata, crea un contrasto di sapori che rende le nocciole tostate salate irresistibili per il palato.</p> <p>In sintesi, le Nocciole tostate salate sono una prelibatezza che combina tradizione e innovazione, esaltando le qualità naturali delle nocciole piemontesi con un tocco di sapidità. Questa combinazione unica le rende un prodotto versatile e gustoso, perfetto per chi cerca un’esperienza culinaria ricca e appagante.</p>"
+         },
+         {
+          "t": "button",
+          "href": "/contatti-e-dove-siamo/",
+          "txt": "Le voglio!"
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "rows": [
+     {
+      "cols": [
+       {
+        "w": "4_4",
+        "mods": [
+         {
+          "t": "text",
+          "k": "et_pb_text_2",
+          "html": "<h2>Come gustare al meglio le nocciole salate</h2>"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "cols": [
+       {
+        "w": "1_2",
+        "mods": [
+         {
+          "t": "blurb",
+          "k": "et_pb_blurb_0",
+          "src": null,
+          "h": "Snack aperitivo",
+          "d": "<p>Le nocciole tostate salate sono l’ideale per accompagnare aperitivi. La loro croccantezza e la nota salata si sposano perfettamente con drink come il prosecco, lo spumante brut e le birre artigianali. Servile in ciotoline insieme a olive, taralli e formaggi freschi per un aperitivo sfizioso e raffinato.</p>"
+         },
+         {
+          "t": "blurb",
+          "k": "et_pb_blurb_1",
+          "src": null,
+          "h": "Insalate gourmet:",
+          "d": "<p>Aggiungi le nocciole tostate salate a insalate miste per un tocco di croccantezza e sapidità. Sono perfette in abbinamento con rucola, pere, gorgonzola e aceto balsamico. Questa combinazione crea un equilibrio di sapori dolci, salati e aciduli, rendendo l’insalata un piatto ricco e gustoso.</p>"
+         },
+         {
+          "t": "blurb",
+          "k": "et_pb_blurb_2",
+          "src": null,
+          "h": "Topping per zuppe e vellutate",
+          "d": "<p>Utilizza le nocciole tostate salate come topping per zuppe e vellutate, aggiungendo una dimensione di croccantezza e sapore. Si abbinano particolarmente bene con vellutate di zucca, carote o piselli. Basta tritarle grossolanamente e cospargerle sulla zuppa prima di servire.</p>"
+         }
+        ]
+       },
+       {
+        "w": "1_2",
+        "mods": [
+         {
+          "t": "blurb",
+          "k": "et_pb_blurb_3",
+          "src": null,
+          "h": "In cucina",
+          "d": "<p>Le nocciole tostate salate possono essere utilizzate per arricchire piatti di carne e pesce. Prova a tritarle e utilizzarle come panatura per petti di pollo, filetti di pesce o scaloppine di vitello. La croccantezza delle nocciole e la nota salata creeranno un contrasto delizioso con la tenerezza della carne o del pesce.</p>"
+         },
+         {
+          "t": "blurb",
+          "k": "et_pb_blurb_4",
+          "src": null,
+          "h": "Degustazione di Vini",
+          "d": "<p>Per un’esperienza di degustazione di vini, abbina le nocciole tostate salate a vini bianchi secchi come il Roero Arneis. Questi vini, con le loro note fresche e fruttate, esaltano la sapidità delle nocciole, creando un equilibrio perfetto. Anche i vini rossi leggeri come il Dolcetto d’Alba possono essere un’ottima scelta, grazie al loro carattere morbido e rotondo.</p>"
+         },
+         {
+          "t": "image",
+          "k": "et_pb_image_1",
+          "src": "nocciole-salate.jpg",
+          "w": "800",
+          "h": "524"
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "rows": [
+     {
+      "cols": [
+       {
+        "w": "4_4",
+        "mods": [
+         {
+          "t": "text",
+          "k": "et_pb_text_3",
+          "html": "<h4>“Nocciola Piemonte IGP” delle Langhe</h4> <h2>Scopri tutti i nostri prodotti</h2>"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "cols": [
+       {
+        "w": "1_3",
+        "mods": [
+         {
+          "t": "blurb",
+          "k": "et_pb_blurb_5",
+          "src": "Nocciole.jpg",
+          "h": "Nocciole tostate",
+          "d": "<p>Le nocciole delle Langhe sono apprezzate dai palati più raffinati e dai professionisti del settore alimentare.</p>"
+         }
+        ]
+       },
+       {
+        "w": "1_3",
+        "mods": [
+         {
+          "t": "blurb",
+          "k": "et_pb_blurb_6",
+          "src": "nocciole-salate.jpg",
+          "h": "Nocciole salate",
+          "d": "<p>La salatura aggiunge una dimensione di gusto che le rende particolarmente apprezzate come snack e in abbinamento con bevande.</p>"
+         }
+        ]
+       },
+       {
+        "w": "1_3",
+        "mods": [
+         {
+          "t": "blurb",
+          "k": "et_pb_blurb_7",
+          "src": "nocciole-crude.jpg",
+          "h": "Nocciole crude",
+          "d": "<p>Le nocciole crude si distinguono per il loro sapore delicato e naturale, che conserva tutte le proprietà organolettiche e nutrizionali del frutto appena raccolto.</p>"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "cols": [
+       {
+        "w": "1_3",
+        "mods": [
+         {
+          "t": "blurb",
+          "k": "et_pb_blurb_8",
+          "src": "nocciole-cioccolato-latte.jpg",
+          "h": "Nocciole al cioccolato",
+          "d": "<p>La combinazione di nocciole tostate e cioccolato al latte rappresenta un connubio di tradizione e innovazione.</p>"
+         }
+        ]
+       },
+       {
+        "w": "1_3",
+        "mods": [
+         {
+          "t": "blurb",
+          "k": "et_pb_blurb_9",
+          "src": "nocciole-cioccolato-fondente.jpg",
+          "h": "Nocciole al cioccolato fondente",
+          "d": "<p>Il cioccolato fondente, con le sue note amare e intense, crea un contrasto armonioso con la dolcezza naturale delle nocciole tostate.</p>"
+         }
+        ]
+       },
+       {
+        "w": "1_3",
+        "mods": [
+         {
+          "t": "blurb",
+          "k": "et_pb_blurb_10",
+          "src": "Nocciole-cioccolato-bianco.jpg",
+          "h": "Nocciole al cioccolato bianco",
+          "d": "<p>Il cioccolato bianco, con la sua dolcezza delicata e la texture cremosa, si sposa alla perfezione con il sapore aromatico delle nocciole tostate.</p>"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "cols": [
+       {
+        "w": "1_3",
+        "mods": [
+         {
+          "t": "blurb",
+          "k": "et_pb_blurb_11",
+          "src": "granella-nocciole.jpg",
+          "h": "Granella di nocciole",
+          "d": "<p>La lavorazione in granella permette di ottenere piccoli pezzi croccanti e fragranti, pronti per essere utilizzati in cucina.</p>"
+         }
+        ]
+       },
+       {
+        "w": "1_3",
+        "mods": [
+         {
+          "t": "blurb",
+          "k": "et_pb_blurb_12",
+          "src": "pasta-di-nocciole.jpg",
+          "h": "Pasta di nocciole",
+          "d": "<p>È ideale per creare creme spalmabili, gelati, torte, biscotti e molti altri dolci, offrendo una base cremosa e saporita che esalta ogni ricetta.</p>"
+         }
+        ]
+       },
+       {
+        "w": "1_3",
+        "mods": [
+         {
+          "t": "blurb",
+          "k": "et_pb_blurb_13",
+          "src": "farina-nocciole.jpg",
+          "h": "Farina di nocciole",
+          "d": "<p>Ingrediente perfetto per chi desidera arricchire le proprie ricette con un tocco di autenticità e raffinatezza.</p>"
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "anim": [
+   {
+    "class": "et_pb_image_0",
+    "style": "transformAnim",
+    "repeat": "once",
+    "duration": "1000ms",
+    "delay": "0ms",
+    "intensity": "2%",
+    "starting_opacity": "0%",
+    "speed_curve": "ease-in-out",
+    "style_tablet": "transformAnim",
+    "style_phone": "transformAnim"
+   }
+  ]
+ },
+ "nocciole-tostate": {
+  "title": "Nocciole tostate | GentiLanga prodotti a base di nocciole delle Langhe",
+  "desc": "",
+  "secs": [
+   {
+    "rows": [
+     {
+      "cols": [
+       {
+        "w": "3_5",
+        "mods": [
+         {
+          "t": "image",
+          "k": "et_pb_image_0",
+          "src": "busta-nocciole-tostate.jpg",
+          "w": "1000",
+          "h": "1400"
+         }
+        ]
+       },
+       {
+        "w": "2_5",
+        "mods": [
+         {
+          "t": "text",
+          "k": "et_pb_text_0",
+          "html": "<h1>Nocciole tostate</h1> <p>“Nocciola Piemonte IGP” delle Langhe</p>"
+         },
+         {
+          "t": "text",
+          "k": "et_pb_text_1",
+          "html": "<p>Le Nocciole tostate “Nocciola Piemonte IGP” delle Langhe rappresentano una delle eccellenze gastronomiche del territorio piemontese, rinomate a livello internazionale per la loro qualità superiore e il gusto inconfondibile. Coltivate nel cuore delle Langhe, una regione collinare del Piemonte famosa per i suoi paesaggi vitivinicoli e gastronomici, queste nocciole beneficiano di un microclima ideale e di un terreno particolarmente fertile, che contribuiscono a esaltare le loro caratteristiche organolettiche.</p> <p>Questa prelibatezza è il frutto di una tradizione secolare e di un sapere tramandato di generazione in generazione, che oggi continua a rappresentare un simbolo di eccellenza e un vanto per la gastronomia italiana. Le nocciole delle Langhe sono apprezzate dai palati più raffinati e dai professionisti del settore alimentare, confermando il loro ruolo di protagoniste nella valorizzazione del patrimonio culinario piemontese.</p>"
+         },
+         {
+          "t": "button",
+          "href": "/contatti-e-dove-siamo/",
+          "txt": "Le voglio!"
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "rows": [
+     {
+      "cols": [
+       {
+        "w": "4_4",
+        "mods": [
+         {
+          "t": "text",
+          "k": "et_pb_text_2",
+          "html": "<h4>“Nocciola Piemonte IGP” delle Langhe</h4> <h2>Come gustare al meglio le nocciole tostate</h2>"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "cols": [
+       {
+        "w": "1_2",
+        "mods": [
+         {
+          "t": "blurb",
+          "k": "et_pb_blurb_0",
+          "src": null,
+          "h": "Per ogni momento della giornata",
+          "d": "<p>Le nocciole tostate “Nocciola Piemonte IGP” delle Langhe offrono un’esperienza gustativa unica, sia consumate da sole che come ingrediente in svariate preparazioni culinarie. La loro croccantezza e il sapore ricco le rendono uno snack ideale per ogni momento della giornata, perfetto per una pausa golosa e salutare.</p>"
+         },
+         {
+          "t": "blurb",
+          "k": "et_pb_blurb_1",
+          "src": null,
+          "h": "In cucina",
+          "d": "<p>In cucina, le nocciole tostate “Nocciola Piemonte IGP” sono ideali per preparare pesto di nocciole, da utilizzare come condimento per pasta e risotti. Possono essere tritate e aggiunte a impasti di dolci, come torte e biscotti, per conferire una nota croccante e un sapore unico. Sono ottime anche per arricchire il ripieno di arrosti e carni bianche, creando un contrasto gustoso e raffinato.</p>"
+         },
+         {
+          "t": "blurb",
+          "k": "et_pb_blurb_2",
+          "src": null,
+          "h": "Abbinamenti raffinati",
+          "d": "<p>Per una degustazione raffinata, si consiglia di servire le nocciole tostate con formaggi stagionati e salumi pregiati, accompagnati da un calice di vino piemontese. Questo abbinamento esalta le caratteristiche di ogni elemento, offrendo un’esperienza sensoriale completa e armoniosa, che celebra le eccellenze enogastronomiche del territorio delle Langhe.</p>"
+         }
+        ]
+       },
+       {
+        "w": "1_2",
+        "mods": [
+         {
+          "t": "blurb",
+          "k": "et_pb_blurb_3",
+          "src": null,
+          "h": "Gustarle al naturale",
+          "d": "<p>Per apprezzare al meglio le nocciole tostate intere, si consiglia di gustarle al naturale, in modo da percepire appieno il loro aroma e il retrogusto dolce e persistente. Sono perfette da aggiungere a insalate miste, per dare un tocco croccante e un apporto nutrizionale equilibrato. Possono essere utilizzate come topping per yogurt, gelati e dessert, oppure aggiunte a mix di frutta secca per uno spuntino energetico.</p>"
+         },
+         {
+          "t": "blurb",
+          "k": "et_pb_blurb_4",
+          "src": null,
+          "h": "Con il vino",
+          "d": "<p>Gli abbinamenti con il vino sono un aspetto fondamentale per esaltare le qualità delle nocciole tostate. Si sposano perfettamente con i vini dolci delle Langhe, come il Moscato d’Asti e il Passito, che ne esaltano la dolcezza e il profumo. Anche i vini rossi strutturati, come il Barolo e il Barbaresco, creano un abbinamento interessante, contrastando il sapore delle nocciole con le loro note tanniche e complesse.</p>"
+         },
+         {
+          "t": "image",
+          "k": "et_pb_image_1",
+          "src": "Nocciole.jpg",
+          "w": "800",
+          "h": "674"
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "rows": [
+     {
+      "cols": [
+       {
+        "w": "4_4",
+        "mods": [
+         {
+          "t": "text",
+          "k": "et_pb_text_3",
+          "html": "<h4>“Nocciola Piemonte IGP” delle Langhe</h4> <h2>Scopri tutti i nostri prodotti</h2>"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "cols": [
+       {
+        "w": "1_3",
+        "mods": [
+         {
+          "t": "blurb",
+          "k": "et_pb_blurb_5",
+          "src": "Nocciole.jpg",
+          "h": "Nocciole tostate",
+          "d": "<p>Le nocciole delle Langhe sono apprezzate dai palati più raffinati e dai professionisti del settore alimentare.</p>"
+         }
+        ]
+       },
+       {
+        "w": "1_3",
+        "mods": [
+         {
+          "t": "blurb",
+          "k": "et_pb_blurb_6",
+          "src": "nocciole-salate.jpg",
+          "h": "Nocciole salate",
+          "d": "<p>La salatura aggiunge una dimensione di gusto che le rende particolarmente apprezzate come snack e in abbinamento con bevande.</p>"
+         }
+        ]
+       },
+       {
+        "w": "1_3",
+        "mods": [
+         {
+          "t": "blurb",
+          "k": "et_pb_blurb_7",
+          "src": "nocciole-crude.jpg",
+          "h": "Nocciole crude",
+          "d": "<p>Le nocciole crude si distinguono per il loro sapore delicato e naturale, che conserva tutte le proprietà organolettiche e nutrizionali del frutto appena raccolto.</p>"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "cols": [
+       {
+        "w": "1_3",
+        "mods": [
+         {
+          "t": "blurb",
+          "k": "et_pb_blurb_8",
+          "src": "nocciole-cioccolato-latte.jpg",
+          "h": "Nocciole al cioccolato",
+          "d": "<p>La combinazione di nocciole tostate e cioccolato al latte rappresenta un connubio di tradizione e innovazione.</p>"
+         }
+        ]
+       },
+       {
+        "w": "1_3",
+        "mods": [
+         {
+          "t": "blurb",
+          "k": "et_pb_blurb_9",
+          "src": "nocciole-cioccolato-fondente.jpg",
+          "h": "Nocciole al cioccolato fondente",
+          "d": "<p>Il cioccolato fondente, con le sue note amare e intense, crea un contrasto armonioso con la dolcezza naturale delle nocciole tostate.</p>"
+         }
+        ]
+       },
+       {
+        "w": "1_3",
+        "mods": [
+         {
+          "t": "blurb",
+          "k": "et_pb_blurb_10",
+          "src": "Nocciole-cioccolato-bianco.jpg",
+          "h": "Nocciole al cioccolato bianco",
+          "d": "<p>Il cioccolato bianco, con la sua dolcezza delicata e la texture cremosa, si sposa alla perfezione con il sapore aromatico delle nocciole tostate.</p>"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "cols": [
+       {
+        "w": "1_3",
+        "mods": [
+         {
+          "t": "blurb",
+          "k": "et_pb_blurb_11",
+          "src": "granella-nocciole.jpg",
+          "h": "Granella di nocciole",
+          "d": "<p>La lavorazione in granella permette di ottenere piccoli pezzi croccanti e fragranti, pronti per essere utilizzati in cucina.</p>"
+         }
+        ]
+       },
+       {
+        "w": "1_3",
+        "mods": [
+         {
+          "t": "blurb",
+          "k": "et_pb_blurb_12",
+          "src": "pasta-di-nocciole.jpg",
+          "h": "Pasta di nocciole",
+          "d": "<p>È ideale per creare creme spalmabili, gelati, torte, biscotti e molti altri dolci, offrendo una base cremosa e saporita che esalta ogni ricetta.</p>"
+         }
+        ]
+       },
+       {
+        "w": "1_3",
+        "mods": [
+         {
+          "t": "blurb",
+          "k": "et_pb_blurb_13",
+          "src": "farina-nocciole.jpg",
+          "h": "Farina di nocciole",
+          "d": "<p>Ingrediente perfetto per chi desidera arricchire le proprie ricette con un tocco di autenticità e raffinatezza.</p>"
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "anim": [
+   {
+    "class": "et_pb_image_0",
+    "style": "transformAnim",
+    "repeat": "once",
+    "duration": "1000ms",
+    "delay": "0ms",
+    "intensity": "2%",
+    "starting_opacity": "0%",
+    "speed_curve": "ease-in-out",
+    "style_tablet": "transformAnim",
+    "style_phone": "transformAnim"
+   }
+  ]
+ },
+ "pasta-di-nocciole": {
+  "title": "Pasta di nocciole | GentiLanga prodotti a base di nocciole delle Langhe",
+  "desc": "",
+  "secs": [
+   {
+    "rows": [
+     {
+      "cols": [
+       {
+        "w": "3_5",
+        "mods": [
+         {
+          "t": "image",
+          "k": "et_pb_image_0",
+          "src": "vasetto-pasta-nocciole.jpg",
+          "w": "1000",
+          "h": "1486"
+         }
+        ]
+       },
+       {
+        "w": "2_5",
+        "mods": [
+         {
+          "t": "text",
+          "k": "et_pb_text_0",
+          "html": "<h1>Pasta di nocciole</h1> <p>“Nocciola Piemonte IGP” delle Langhe</p>"
+         },
+         {
+          "t": "text",
+          "k": "et_pb_text_1",
+          "html": "<p>La pasta di nocciole tostate è un ingrediente straordinario in cucina, capace di arricchire sia preparazioni dolci che salate con il suo sapore ricco e naturale. È ideale per creare creme spalmabili, gelati, torte, biscotti e molti altri dolci, offrendo una base cremosa e saporita che esalta ogni ricetta. In ambito salato, può essere utilizzata per arricchire salse, condimenti e ripieni, aggiungendo una nota di profondità e complessità ai piatti.</p> <p>Oltre al suo utilizzo in cucina, la pasta di nocciole tostate “Nocciola Piemonte IGP” delle Langhe è anche un ottimo complemento nutrizionale. Ricca di vitamine, minerali, antiossidanti e acidi grassi essenziali, rappresenta una scelta sana e gustosa per chi desidera integrare nella propria dieta ingredienti naturali e di alta qualità.</p>"
+         },
+         {
+          "t": "button",
+          "href": "/contatti-e-dove-siamo/",
+          "txt": "La voglio!"
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "rows": [
+     {
+      "cols": [
+       {
+        "w": "4_4",
+        "mods": [
+         {
+          "t": "text",
+          "k": "et_pb_text_2",
+          "html": "<h4>“Nocciola Piemonte IGP” delle Langhe</h4> <h2>Come utilizzare al meglio la pasta di nocciole</h2>"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "cols": [
+       {
+        "w": "1_2",
+        "mods": [
+         {
+          "t": "blurb",
+          "k": "et_pb_blurb_0",
+          "src": null,
+          "h": "Creme spalmabili e dolci al cucchiaio",
+          "d": "<p>Mescola la pasta di nocciole con zucchero e olio di nocciola per creare una deliziosa crema spalmabile. Perfetta da spalmare su pane tostato, fette biscottate o come ripieno per croissant e brioche. Aggiungi la pasta di nocciole alle tue mousse e budini per un sapore ricco e cremoso. Puoi incorporarla in una mousse al cioccolato per un dessert raffinato e delizioso.</p>"
+         },
+         {
+          "t": "blurb",
+          "k": "et_pb_blurb_1",
+          "src": null,
+          "h": "Gelati e sorbetti",
+          "d": "<p>Utilizza la pasta di nocciole come base per preparare un autentico gelato alla nocciola. La sua consistenza cremosa e il sapore intenso renderanno il gelato irresistibile. Aggiungi la pasta di nocciole a un sorbetto alla vaniglia o al cioccolato per un tocco di gusto in più e una consistenza vellutata.</p>"
+         },
+         {
+          "t": "blurb",
+          "k": "et_pb_blurb_2",
+          "src": null,
+          "h": "Pasticceria e dolci da forno",
+          "d": "<p>Incorporala nell’impasto di torte e biscotti per aggiungere un sapore di nocciola ricco e aromatico. Prova a preparare una torta alla nocciola o dei biscotti alle nocciole per un dolce goloso. Usa la pasta di nocciole come ripieno per dolci come crostate, brioche e bignè. Il sapore intenso e la consistenza cremosa faranno di ogni morso un’esperienza unica.</p>"
+         }
+        ]
+       },
+       {
+        "w": "1_2",
+        "mods": [
+         {
+          "t": "blurb",
+          "k": "et_pb_blurb_3",
+          "src": null,
+          "h": "Salse e condimenti",
+          "d": "<p>Aggiungi la pasta di nocciole a salse per carne, pesce o verdure. Puoi preparare una salsa di nocciole per accompagnare un arrosto di maiale o un filetto di pesce, creando un piatto gourmet. Mescola la pasta di nocciole con olio d’oliva, aceto balsamico e miele per un condimento unico e delizioso per le tue insalate.</p>"
+         },
+         {
+          "t": "blurb",
+          "k": "et_pb_blurb_4",
+          "src": null,
+          "h": "Bevande e smoothies",
+          "d": "<p>Aggiungi un cucchiaio di pasta di nocciole ai tuoi smoothies per un sapore ricco e una dose extra di nutrienti. Si abbina perfettamente con frutta come banane, cioccolato e latte. Prepara una bevanda vegetale mescolando la pasta di nocciole con acqua e dolcificanti naturali. Filtra il composto per ottenere un latte di nocciole cremoso e saporito, perfetto per la colazione o per accompagnare caffè e tè.</p>"
+         },
+         {
+          "t": "image",
+          "k": "et_pb_image_1",
+          "src": "pasta-di-nocciole.jpg",
+          "w": "800",
+          "h": "460"
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "rows": [
+     {
+      "cols": [
+       {
+        "w": "4_4",
+        "mods": [
+         {
+          "t": "text",
+          "k": "et_pb_text_3",
+          "html": "<h4>“Nocciola Piemonte IGP” delle Langhe</h4> <h2>Scopri tutti i nostri prodotti</h2>"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "cols": [
+       {
+        "w": "1_3",
+        "mods": [
+         {
+          "t": "blurb",
+          "k": "et_pb_blurb_5",
+          "src": "Nocciole.jpg",
+          "h": "Nocciole tostate",
+          "d": "<p>Le nocciole delle Langhe sono apprezzate dai palati più raffinati e dai professionisti del settore alimentare.</p>"
+         }
+        ]
+       },
+       {
+        "w": "1_3",
+        "mods": [
+         {
+          "t": "blurb",
+          "k": "et_pb_blurb_6",
+          "src": "nocciole-salate.jpg",
+          "h": "Nocciole salate",
+          "d": "<p>La salatura aggiunge una dimensione di gusto che le rende particolarmente apprezzate come snack e in abbinamento con bevande.</p>"
+         }
+        ]
+       },
+       {
+        "w": "1_3",
+        "mods": [
+         {
+          "t": "blurb",
+          "k": "et_pb_blurb_7",
+          "src": "nocciole-crude.jpg",
+          "h": "Nocciole crude",
+          "d": "<p>Le nocciole crude si distinguono per il loro sapore delicato e naturale, che conserva tutte le proprietà organolettiche e nutrizionali del frutto appena raccolto.</p>"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "cols": [
+       {
+        "w": "1_3",
+        "mods": [
+         {
+          "t": "blurb",
+          "k": "et_pb_blurb_8",
+          "src": "nocciole-cioccolato-latte.jpg",
+          "h": "Nocciole al cioccolato",
+          "d": "<p>La combinazione di nocciole tostate e cioccolato al latte rappresenta un connubio di tradizione e innovazione.</p>"
+         }
+        ]
+       },
+       {
+        "w": "1_3",
+        "mods": [
+         {
+          "t": "blurb",
+          "k": "et_pb_blurb_9",
+          "src": "nocciole-cioccolato-fondente.jpg",
+          "h": "Nocciole al cioccolato fondente",
+          "d": "<p>Il cioccolato fondente, con le sue note amare e intense, crea un contrasto armonioso con la dolcezza naturale delle nocciole tostate.</p>"
+         }
+        ]
+       },
+       {
+        "w": "1_3",
+        "mods": [
+         {
+          "t": "blurb",
+          "k": "et_pb_blurb_10",
+          "src": "Nocciole-cioccolato-bianco.jpg",
+          "h": "Nocciole al cioccolato bianco",
+          "d": "<p>Il cioccolato bianco, con la sua dolcezza delicata e la texture cremosa, si sposa alla perfezione con il sapore aromatico delle nocciole tostate.</p>"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "cols": [
+       {
+        "w": "1_3",
+        "mods": [
+         {
+          "t": "blurb",
+          "k": "et_pb_blurb_11",
+          "src": "granella-nocciole.jpg",
+          "h": "Granella di nocciole",
+          "d": "<p>La lavorazione in granella permette di ottenere piccoli pezzi croccanti e fragranti, pronti per essere utilizzati in cucina.</p>"
+         }
+        ]
+       },
+       {
+        "w": "1_3",
+        "mods": [
+         {
+          "t": "blurb",
+          "k": "et_pb_blurb_12",
+          "src": "pasta-di-nocciole.jpg",
+          "h": "Pasta di nocciole",
+          "d": "<p>È ideale per creare creme spalmabili, gelati, torte, biscotti e molti altri dolci, offrendo una base cremosa e saporita che esalta ogni ricetta.</p>"
+         }
+        ]
+       },
+       {
+        "w": "1_3",
+        "mods": [
+         {
+          "t": "blurb",
+          "k": "et_pb_blurb_13",
+          "src": "farina-nocciole.jpg",
+          "h": "Farina di nocciole",
+          "d": "<p>Ingrediente perfetto per chi desidera arricchire le proprie ricette con un tocco di autenticità e raffinatezza.</p>"
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "anim": [
+   {
+    "class": "et_pb_image_0",
+    "style": "transformAnim",
+    "repeat": "once",
+    "duration": "1000ms",
+    "delay": "0ms",
+    "intensity": "2%",
+    "starting_opacity": "0%",
+    "speed_curve": "ease-in-out",
+    "style_tablet": "transformAnim",
+    "style_phone": "transformAnim"
+   }
+  ]
+ }
+}

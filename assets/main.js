@@ -1,0 +1,64 @@
+(function () {
+  // ---------- animazioni all'ingresso nel viewport (una sola volta) ----------
+  var els = document.querySelectorAll('.anim');
+  if ('IntersectionObserver' in window) {
+    var io = new IntersectionObserver(function (entries) {
+      entries.forEach(function (e) {
+        if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); }
+      });
+    }, { threshold: 0.1 });
+    els.forEach(function (el) { io.observe(el); });
+  } else {
+    els.forEach(function (el) { el.classList.add('in'); });
+  }
+
+  // ---------- widget chat ----------
+  var chat = document.getElementById('chat');
+  if (chat) {
+    var btn = chat.querySelector('.chat-btn');
+    var pill = chat.querySelector('.chat-pill');
+    var close = chat.querySelector('.chat-x');
+    var time = chat.querySelector('.chat-time');
+    var d = new Date();
+    time.textContent = String(d.getHours()).padStart(2, '0') + ':' + String(d.getMinutes()).padStart(2, '0');
+
+    var open = function () { chat.classList.add('open'); chat.classList.remove('pill'); };
+    var shut = function () {
+      chat.classList.remove('open');
+      setTimeout(function () { chat.classList.add('pill'); }, 2500);
+    };
+    btn.addEventListener('click', function () { chat.classList.contains('open') ? shut() : open(); });
+    pill.addEventListener('click', open);
+    close.addEventListener('click', shut);
+
+    // al primo accesso della sessione il popup si apre da solo
+    var seen = false;
+    try { seen = sessionStorage.getItem('gl_chat') === '1'; sessionStorage.setItem('gl_chat', '1'); } catch (e) {}
+    if (!seen) setTimeout(open, 800);
+    else setTimeout(function () { chat.classList.add('pill'); }, 3000);
+  }
+
+  // ---------- form contatti ----------
+  var form = document.getElementById('contact-form');
+  if (form) {
+    form.addEventListener('submit', function (ev) {
+      ev.preventDefault();
+      var ok = true;
+      form.querySelectorAll('[data-req]').forEach(function (f) {
+        var inputs = f.querySelectorAll('input:not([type=checkbox]),textarea');
+        var cb = f.querySelector('input[type=checkbox]');
+        var bad = false;
+        inputs.forEach(function (i) {
+          if (!i.value.trim()) bad = true;
+          if (i.type === 'email' && i.value && !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(i.value)) bad = true;
+        });
+        if (cb && !cb.checked) bad = true;
+        f.classList.toggle('invalid', bad);
+        if (bad) ok = false;
+      });
+      if (!ok) return;
+      form.style.display = 'none';
+      document.getElementById('form-ok').style.display = 'block';
+    });
+  }
+})();

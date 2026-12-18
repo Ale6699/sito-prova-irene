@@ -1,0 +1,18 @@
+{
+ "_info": "Codice QR -> pagina di destinazione. Il QR stampato punta sempre a <SITO>/q/<codice>/: per cambiare destinazione basta modificare qui e rilanciare python3 build.py.",
+ "base_url": "https://ale6699.github.io/sito-prova-irene/",
+ "codes": {
+  "home": {"label": "Home", "target": "index.html"},
+  "tostate": {"label": "Nocciole tostate", "target": "nocciole-tostate.html"},
+  "salate": {"label": "Nocciole salate", "target": "nocciole-salate.html"},
+  "crude": {"label": "Nocciole crude", "target": "nocciole-crude.html"},
+  "latte": {"label": "Nocciole cioccolato al latte", "target": "nocciole-cioccolato-al-latte.html"},
+  "fondente": {"label": "Nocciole cioccolato fondente", "target": "nocciole-cioccolato-fondente.html"},
+  "bianco": {"label": "Nocciole cioccolato bianco", "target": "nocciole-cioccolato-bianco.html"},
+  "granella": {"label": "Granella di nocciole", "target": "granella-di-nocciole.html"},
+  "pasta": {"label": "Pasta di nocciole", "target": "pasta-di-nocciole.html"},
+  "farina": {"label": "Farina di nocciole", "target": "farina-di-nocciole.html"},
+  "azienda": {"label": "Azienda agricola e laboratorio artigianale", "target": "azienda-agricola-e-laboratorio-artigianale.html"},
+  "contatti": {"label": "Contatti e dove siamo", "target": "contatti-e-dove-siamo.html"}
+ }
+}

@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="it-IT">
+<head>
+<meta charset="UTF-8">
+<meta name="robots" content="noindex">
+<title>Pagina non trovata | GentiLanga</title>
+<script>
+// Un codice QR sconosciuto (…/q/xyz/) porta all'indice dei QR, il resto alla home.
+(function () {
+  var base = "/sito-prova-irene/";
+  var p = location.pathname;
+  var i = p.indexOf(base);
+  var root = i >= 0 ? p.slice(0, i + base.length) : '/';
+  var rest = i >= 0 ? p.slice(i + base.length) : p.replace(/^\//, '');
+  location.replace(root + (rest.indexOf('q/') === 0 ? 'q/' : 'index.html'));
+})();
+</script>
+</head>
+<body><p>Pagina non trovata. <a href="/sito-prova-irene/index.html">Vai alla home</a></p></body>
+</html>
