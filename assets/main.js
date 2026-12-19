@@ -1,6 +1,7 @@
 (function () {
   // ---------- animazioni all'ingresso nel viewport (una sola volta) ----------
   var els = document.querySelectorAll('.anim');
+  var startAnims = function () {
   if ('IntersectionObserver' in window) {
     var io = new IntersectionObserver(function (entries) {
       entries.forEach(function (e) {
@@ -10,6 +11,34 @@
     els.forEach(function (el) { io.observe(el); });
   } else {
     els.forEach(function (el) { el.classList.add('in'); });
+  }
+  };
+
+  // ---------- intro home: la nocciola che si apre ----------
+  var root = document.documentElement;
+  var intro = document.getElementById('intro');
+  if (intro && root.classList.contains('intro-on')) {
+    var ended = false;
+    var finish = function () {
+      if (ended) return;
+      ended = true;
+      root.classList.remove('intro-on');
+      intro.remove();
+      startAnims();
+    };
+    // l'ultima animazione (introEnd) chiude l'overlay; il timeout è una rete di sicurezza
+    intro.addEventListener('animationend', function (e) { if (e.target === intro) finish(); });
+    setTimeout(finish, 3600);
+    // clic o tasto: salta l'intro
+    var skip = function () {
+      if (ended || intro.classList.contains('skip')) return;
+      intro.classList.add('skip');
+      setTimeout(finish, 350);
+    };
+    intro.addEventListener('click', skip);
+    window.addEventListener('keydown', skip, { once: true });
+  } else {
+    startAnims();
   }
 
   // ---------- widget chat ----------
@@ -34,7 +63,8 @@
     // al primo accesso della sessione il popup si apre da solo
     var seen = false;
     try { seen = sessionStorage.getItem('gl_chat') === '1'; sessionStorage.setItem('gl_chat', '1'); } catch (e) {}
-    if (!seen) setTimeout(open, 800);
+    // con l'intro della home in corso, il popup aspetta che la nocciola si sia aperta
+    if (!seen) setTimeout(open, root.classList.contains('intro-on') ? 3900 : 800);
     else setTimeout(function () { chat.classList.add('pill'); }, 3000);
   }
 
