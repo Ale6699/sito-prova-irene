@@ -280,8 +280,8 @@ FOOT = '''</main>
 '''
 
 # ------------------------------------------------------------------ intro home
-# Animazione d'apertura: una nocciola che si crepa e si apre a metà svelando
-# la pagina. Parte una volta per sessione (aggiungere ?intro all'indirizzo per
+# Animazione d'apertura: una nocciola vera (ritagliata dalle foto del sito) che
+# si crepa e si apre a metà svelando la pagina. Parte una volta per sessione (aggiungere ?intro all'indirizzo per
 # rivederla) e mai con "riduci movimento" attivo.
 
 INTRO_HEAD = '''<script>(function(){var d=document.documentElement,f=/[?&]intro\\b/.test(location.search);
@@ -289,39 +289,41 @@ try{if(!f&&(matchMedia('(prefers-reduced-motion: reduce)').matches||sessionStora
 sessionStorage.setItem('gl_intro','1')}catch(e){}d.classList.add('intro-on')})()</script>
 '''
 
-NUT_SHELL = '''<path fill="url(#nShell)" d="M100 12C122 30 181 70 182 140C183 198 146 228 100 228C54 228 17 198 18 140C19 70 78 30 100 12Z"/>
-<g fill="none" stroke="#3a1e0b" stroke-opacity=".22" stroke-width="1.6" stroke-linecap="round">
-<path d="M100 16C84 60 70 120 76 196"/><path d="M100 16C116 60 130 120 124 196"/>
-<path d="M100 16C64 54 44 110 50 182"/><path d="M100 16C136 54 156 110 150 182"/><path d="M100 16C98 80 98 140 100 200"/></g>
-<path fill="url(#nCap)" d="M34 186C58 166 142 166 166 186C154 214 130 228 100 228C70 228 46 214 34 186Z"/>
-<path fill="url(#nDots)" d="M34 186C58 166 142 166 166 186C154 214 130 228 100 228C70 228 46 214 34 186Z"/>
-<ellipse cx="68" cy="88" rx="20" ry="38" fill="#fff" opacity=".16" transform="rotate(24 68 88)"/>
-<path fill="#2f1808" d="M100 6C103 12 104 18 100 24C96 18 97 12 100 6Z"/>'''
+INTRO_PRELOAD = ''.join('<link rel="preload" as="image" href="img/intro-%s.webp">\n' % n
+                        for n in ('shell-l', 'shell-r', 'shell', 'kernel'))
 
-INTRO_HTML = '''<div id="intro" aria-hidden="true">
- <svg width="0" height="0" style="position:absolute"><defs>
-  <radialGradient id="nShell" cx="35%" cy="32%" r="80%"><stop offset="0" stop-color="#c98a4b"/><stop offset=".45" stop-color="#8a5126"/><stop offset="1" stop-color="#4a250d"/></radialGradient>
-  <linearGradient id="nCap" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#d8b98a"/><stop offset="1" stop-color="#a7804f"/></linearGradient>
-  <pattern id="nDots" width="7" height="7" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1" fill="#6b4422" opacity=".35"/><circle cx="5.5" cy="5" r=".7" fill="#fff" opacity=".25"/></pattern>
-  <radialGradient id="nKernel" cx="38%" cy="35%" r="75%"><stop offset="0" stop-color="#f3dcb0"/><stop offset=".6" stop-color="#d2a66c"/><stop offset="1" stop-color="#a06c3a"/></radialGradient>
-  <clipPath id="nClipL"><path d="M-10-10H100L96 40L104 64L95 92L105 120L96 150L104 178L97 204L100 240H-10Z"/></clipPath>
-  <clipPath id="nClipR"><path d="M210-10H100L96 40L104 64L95 92L105 120L96 150L104 178L97 204L100 240H210Z"/></clipPath>
- </defs></svg>
+
+def intro_bits():
+    """Schegge di guscio e polvere che schizzano dalla crepa (posizioni fisse, pseudo-casuali)."""
+    import random
+    rnd = random.Random(11)
+    out = []
+    for i in range(14):
+        side = -1 if i % 2 else 1
+        out.append('<i class="intro-bit%s" style="--sx:%d%%;--sy:%d%%;--x:%dpx;--y:%dpx;--r:%ddeg;--s:%dpx;--d:%dms"></i>'
+                   % (' dust' if i >= 8 else '', rnd.randint(49, 57), rnd.randint(12, 80),
+                      side * rnd.randint(60, 260), rnd.randint(-160, 120), side * rnd.randint(90, 540),
+                      rnd.randint(3, 6) if i >= 8 else rnd.randint(7, 15), rnd.randint(0, 120)))
+    return ''.join(out)
+
+
+INTRO_HTML = """<div id="intro" aria-hidden="true">
  <div class="intro-curtain l"></div><div class="intro-curtain r"></div>
  <div class="intro-stage">
-  <div class="intro-glow"></div>
-  <svg class="intro-kernel" viewBox="0 0 200 240"><path fill="url(#nKernel)" d="M100 52C120 64 152 94 152 142C152 184 128 204 100 204C72 204 48 184 48 142C48 94 80 64 100 52Z"/>
-   <g fill="none" stroke="#8a5528" stroke-opacity=".35" stroke-width="1.4" stroke-linecap="round"><path d="M100 60C90 100 86 150 92 196"/><path d="M100 60C112 100 118 150 110 196"/><path d="M70 100C64 130 66 160 76 186"/><path d="M130 100C136 130 134 160 124 186"/></g>
-   <ellipse cx="80" cy="100" rx="10" ry="22" fill="#fff" opacity=".3" transform="rotate(20 80 100)"/></svg>
-  <div class="intro-shake">
-   <svg class="intro-half l" viewBox="0 0 200 240"><g clip-path="url(#nClipL)">%(shell)s</g></svg>
-   <svg class="intro-half r" viewBox="0 0 200 240"><g clip-path="url(#nClipR)">%(shell)s</g></svg>
-   <svg class="intro-crack" viewBox="0 0 200 240"><path d="M100 12L96 40L104 64L95 92L105 120L96 150L104 178L97 204L100 228" pathLength="1"/></svg>
-  </div>
+  <div class="intro-shadow"></div>
+  <div class="intro-drop"><div class="intro-squeeze">
+   <img class="intro-cavity" src="img/intro-shell.webp" alt="">
+   <div class="intro-glow"></div>
+   <img class="intro-kernel" src="img/intro-kernel.webp" alt="">
+   <img class="intro-half l" src="img/intro-shell-l.webp" alt="">
+   <img class="intro-half r" src="img/intro-shell-r.webp" alt="">
+   <img class="intro-whole" src="img/intro-shell.webp" alt="">
+   %s
+  </div></div>
   <div class="intro-label">Nocciola Piemonte IGP</div>
  </div>
 </div>
-'''.replace('%(shell)s', NUT_SHELL)
+""" % intro_bits()
 
 
 MENU2 = [('Azienda agricola e laboratorio artigianale', 'azienda-agricola-e-laboratorio-artigianale.html'),
@@ -341,7 +343,7 @@ def page(slug, body_cls, content):
            content + '\n' +
            FOOT.format(rope=img('bakery-53.png'), menu1=menu1, menu2=menu2))
     if slug == 'home':
-        out = out.replace('</head>', INTRO_HEAD + '</head>', 1).replace('<main>', INTRO_HTML + '<main>', 1)
+        out = out.replace('</head>', INTRO_PRELOAD + INTRO_HEAD + '</head>', 1).replace('<main>', INTRO_HTML + '<main>', 1)
     name = 'index.html' if slug == 'home' else slug + '.html'
     open(os.path.join(ROOT, name), 'w', encoding='utf-8').write(out)
     return name

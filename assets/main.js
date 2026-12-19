@@ -26,9 +26,20 @@
       intro.remove();
       startAnims();
     };
-    // l'ultima animazione (introEnd) chiude l'overlay; il timeout è una rete di sicurezza
-    intro.addEventListener('animationend', function (e) { if (e.target === intro) finish(); });
-    setTimeout(finish, 3600);
+    // parte quando le foto della nocciola sono pronte (al massimo dopo 1,5 s);
+    // l'ultima animazione (introEnd) chiude l'overlay, il timeout è una rete di sicurezza
+    var started = false;
+    var go = function () {
+      if (started) return;
+      started = true;
+      intro.classList.add('go');
+      setTimeout(finish, 3700);
+    };
+    Promise.all([].map.call(intro.querySelectorAll('img'), function (i) {
+      return i.decode ? i.decode().catch(function () {}) : null;
+    })).then(go);
+    setTimeout(go, 1500);
+    intro.addEventListener('animationend', function (e) { if (e.target === intro && started) finish(); });
     // clic o tasto: salta l'intro
     var skip = function () {
       if (ended || intro.classList.contains('skip')) return;
@@ -64,7 +75,7 @@
     var seen = false;
     try { seen = sessionStorage.getItem('gl_chat') === '1'; sessionStorage.setItem('gl_chat', '1'); } catch (e) {}
     // con l'intro della home in corso, il popup aspetta che la nocciola si sia aperta
-    if (!seen) setTimeout(open, root.classList.contains('intro-on') ? 3900 : 800);
+    if (!seen) setTimeout(open, root.classList.contains('intro-on') ? 4200 : 800);
     else setTimeout(function () { chat.classList.add('pill'); }, 3000);
   }
 
